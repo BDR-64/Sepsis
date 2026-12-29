@@ -1,0 +1,108 @@
+id,section,claim,source,source_needle,status,detail
+C01,§2.2/Abstract,"58,557 monocytes (discovery)",submission/tables/reyes_falsification_summary.csv,58557,PASS,kaynak OK; manuskript OK
+C02,Abstract/§3.3,raw IIRS-MS1 ρ=0.557,submission/tables/reyes_falsification_summary.csv,0.557334,PASS,kaynak OK; manuskript OK
+C03,Abstract/§3.3,residual partial ρ=0.233,submission/tables/reyes_falsification_summary.csv,0.232784,PASS,kaynak OK; manuskript OK
+C04,§3.3/§4.1,R²=0.229 (discovery),submission/tables/reyes_falsification_summary.csv,0.229101,PASS,kaynak OK; manuskript OK
+C05,Abstract/§3.3,77.1% orthogonal variance,submission/tables/reyes_falsification_summary.csv,0.770898,PASS,kaynak OK; manuskript OK
+V01,§3.4/§4.1/Table S2,R²=0.820 (GSE167363),submission/tables/falsification_decision_summary.csv,0.819548,PASS,kaynak OK; manuskript OK
+V02,§4.1/Table 7,residual ρ=−0.014 (validation),submission/tables/falsification_decision_summary.csv,-0.014470,PASS,kaynak OK; manuskript OK
+V03,§3.4/Table S2,3.6-fold R² difference (0.820/0.229),submission/tables/falsification_decision_summary.csv,0.819548,PASS,ratio=3.6; manuskript OK
+V04,§3.4,"raw ρ(IIRS, MS1)=0.868 (GSE167363)",submission/tables/falsification_decision_summary.csv,0.868124929937363,PASS,kaynak OK; manuskript OK
+B01,Abstract/§2.4,n=479 patients,submission/tables/gse65682_falsification_summary.csv,"""GSE65682_MARS"",479",PASS,kaynak OK; manuskript OK
+B02,Abstract/§2.4,114 deaths,submission/tables/gse65682_falsification_summary.csv,",114,",PASS,kaynak OK; manuskript OK
+B03,§2.4,23.8% mortality,submission/tables/gse65682_falsification_summary.csv,23.799582,PASS,kaynak OK; manuskript OK
+B04,Abstract/§3.8/Table 7,ΔAUC=+0.0002,submission/tables/gse65682_falsification_summary.csv,0.000192,PASS,kaynak OK; manuskript OK
+B05,§3.8/Table 7,DeLong p=0.812,submission/tables/gse65682_falsification_summary.csv,0.812498871983647,PASS,kaynak OK; manuskript OK
+B06,Abstract/§3.8,Cox HR=0.959,submission/tables/gse65682_falsification_summary.csv,0.958953513823731,PASS,kaynak OK; manuskript OK
+B07,§3.8/Table 7,Cox p=0.907,submission/tables/gse65682_falsification_summary.csv,0.906845596357585,PASS,kaynak OK; manuskript OK
+B08,§3.8/Table 7,log-rank p=0.899,submission/tables/gse65682_falsification_summary.csv,0.89936396961371,PASS,kaynak OK; manuskript OK
+B09,§3.8,baseline AUC=0.639,submission/tables/gse65682_falsification_summary.csv,0.639269406392693,PASS,kaynak OK; manuskript OK
+B10,§3.8,monocyte coefficient β=−2.04,submission/tables/gate4_results.csv,-2.0362023276,PASS,kaynak OK; manuskript OK
+P01,§3.5/Fig 3,patient-level IIRS_R AUC=0.667,smoke_test/real_data/iirs_patient_summary.csv,,PASS,AUC=0.667; manuskript OK
+P02_P25,Table 3,P25 IIRS_R=0.73,smoke_test/real_data/iirs_patient_summary.csv,0.726,PASS,kaynak OK; manuskript OK
+P02_NSES,Table 3,NSES IIRS_R=0.46,smoke_test/real_data/iirs_patient_summary.csv,0.46,PASS,kaynak OK; manuskript OK
+P02_P50,Table 3,P50 IIRS_R=0.24,smoke_test/real_data/iirs_patient_summary.csv,0.235,PASS,kaynak OK; manuskript OK
+P02_S3,Table 3,S3 IIRS_R=−0.04,smoke_test/real_data/iirs_patient_summary.csv,-0.041,PASS,kaynak OK; manuskript OK
+P02_S2,Table 3,S2 IIRS_R=−0.10,smoke_test/real_data/iirs_patient_summary.csv,-0.097,PASS,kaynak OK; manuskript OK
+P02_HC1,Table 3,HC1 IIRS_R=−0.72,smoke_test/real_data/iirs_patient_summary.csv,-0.722,PASS,kaynak OK; manuskript OK
+P02_HC2,Table 3,HC2 IIRS_R=−0.53,smoke_test/real_data/iirs_patient_summary.csv,-0.533,PASS,kaynak OK; manuskript OK
+R04_1,Table 4,rank 1 JUN ρ=0.377,submission/tables/regulon_tf_rankings.csv,"""JUN"",0.3767",PASS,kaynak OK; manuskript OK
+R04_2,Table 4,rank 2 BMAL1 ρ=0.368,submission/tables/regulon_tf_rankings.csv,"""BMAL1"",0.3679",PASS,kaynak OK; manuskript OK
+R04_3,Table 4,rank 3 EPAS1 ρ=0.356,submission/tables/regulon_tf_rankings.csv,"""EPAS1"",0.3560",PASS,kaynak OK; manuskript OK
+R04_4,Table 4,rank 4 AR ρ=0.353,submission/tables/regulon_tf_rankings.csv,"""AR"",0.3531",PASS,kaynak OK; manuskript OK
+R04_5,Table 4,rank 5 EGR1 ρ=0.353,submission/tables/regulon_tf_rankings.csv,"""EGR1"",0.3531",PASS,kaynak OK; manuskript OK
+R04_6,Table 4,rank 6 PPARD ρ=0.345,submission/tables/regulon_tf_rankings.csv,"""PPARD"",0.3445",PASS,kaynak OK; manuskript OK
+R04_7,Table 4,rank 7 NFKB ρ=0.337,submission/tables/regulon_tf_rankings.csv,"""NFKB"",0.3373",PASS,kaynak OK; manuskript OK
+R04_8,Table 4,rank 8 TEAD4 ρ=0.331,submission/tables/regulon_tf_rankings.csv,"""TEAD4"",0.3314",PASS,kaynak OK; manuskript OK
+R05,Table 4/Fig 5,top-8 TF names in order,submission/tables/regulon_tf_rankings.csv,,PASS,"JUN,BMAL1,EPAS1,AR,EGR1,PPARD,NFKB,TEAD4; manuskript OK"
+RS_01,Table S1,rank 1 JUN FDR 3.07e-59,submission/tables/regulon_tf_rankings.csv,3.07487035772903e-59,PASS,kaynak OK; manuskript OK
+RS_02,Table S1,rank 2 BMAL1 FDR 1.95e-56,submission/tables/regulon_tf_rankings.csv,1.95207425041805e-56,PASS,kaynak OK; manuskript OK
+RS_03,Table S1,rank 3 EPAS1 FDR 1.09e-52,submission/tables/regulon_tf_rankings.csv,1.08596499051444e-52,PASS,kaynak OK; manuskript OK
+RS_04,Table S1,rank 4 AR FDR 6.13e-52,submission/tables/regulon_tf_rankings.csv,6.12701885553809e-52,PASS,kaynak OK; manuskript OK
+RS_05,Table S1,rank 5 EGR1 FDR 6.13e-52,submission/tables/regulon_tf_rankings.csv,6.12701885553809e-52,PASS,kaynak OK; manuskript OK
+RS_06,Table S1,rank 6 PPARD FDR 2.55e-49,submission/tables/regulon_tf_rankings.csv,2.55438910197081e-49,PASS,kaynak OK; manuskript OK
+RS_07,Table S1,rank 7 NFKB FDR 3.20e-47,submission/tables/regulon_tf_rankings.csv,3.19740078249432e-47,PASS,kaynak OK; manuskript OK
+RS_08,Table S1,rank 8 TEAD4 FDR 1.60e-45,submission/tables/regulon_tf_rankings.csv,1.60399746071836e-45,PASS,kaynak OK; manuskript OK
+RS_09,Table S1,rank 9 ATF4 ρ=0.307 FDR 6.84e-39,submission/tables/regulon_tf_rankings.csv,6.83954720617498e-39,PASS,kaynak OK; manuskript OK
+RS_10,Table S1,rank 10 RUNX2 ρ=0.307,submission/tables/regulon_tf_rankings.csv,"""RUNX2"",0.3072",PASS,kaynak OK; manuskript OK
+RS_11,Table S1,rank 11 CLOCK ρ=0.303,submission/tables/regulon_tf_rankings.csv,"""CLOCK"",0.3027",PASS,kaynak OK; manuskript OK
+RS_12,Table S1,rank 12 RARB ρ=0.300,submission/tables/regulon_tf_rankings.csv,"""RARB"",0.2998",PASS,kaynak OK; manuskript OK
+RS_13,Table S1,rank 13 FLI1 ρ=0.297,submission/tables/regulon_tf_rankings.csv,"""FLI1"",0.2972",PASS,kaynak OK; manuskript OK
+RS_14,Table S1,rank 14 HIF1A ρ=0.290,submission/tables/regulon_tf_rankings.csv,"""HIF1A"",0.2895",PASS,kaynak OK; manuskript OK
+RS_15,Table S1,rank 15 DMTF1 ρ=0.285,submission/tables/regulon_tf_rankings.csv,"""DMTF1"",0.2851",PASS,kaynak OK; manuskript OK
+RS_16,Table S1,rank 16 NFE2L2 ρ=0.282,submission/tables/regulon_tf_rankings.csv,"""NFE2L2"",0.2822",PASS,kaynak OK; manuskript OK
+RS_17,Table S1,rank 17 HSF1 ρ=0.282,submission/tables/regulon_tf_rankings.csv,"""HSF1"",0.2819",PASS,kaynak OK; manuskript OK
+RS_18,Table S1,rank 18 AP1 ρ=0.281,submission/tables/regulon_tf_rankings.csv,"""AP1"",0.2810",PASS,kaynak OK; manuskript OK
+RS_19,Table S1,rank 19 MTA1 ρ=0.279,submission/tables/regulon_tf_rankings.csv,"""MTA1"",0.2787",PASS,kaynak OK; manuskript OK
+RS_20,Table S1,rank 20 CREB1 ρ=0.272,submission/tables/regulon_tf_rankings.csv,"""CREB1"",0.2717",PASS,kaynak OK; manuskript OK
+F05_ELF5,Table 5,ELF5 1.335/0.751/Δ+0.584,submission/tables/fatal_vs_surviving_tfs.csv,"""ELF5"",1.33456",PASS,kaynak OK; manuskript OK
+F05_MYC,Table 5,MYC 8.407/7.852/Δ+0.555,submission/tables/fatal_vs_surviving_tfs.csv,"""MYC"",8.40738",PASS,kaynak OK; manuskript OK
+F05_MAFG,Table 5,MAFG 0.992/0.524/Δ+0.468,submission/tables/fatal_vs_surviving_tfs.csv,"""MAFG"",0.99230",PASS,kaynak OK; manuskript OK
+F05_ZBTB4,Table 5,ZBTB4 6.729/6.267/Δ+0.462,submission/tables/fatal_vs_surviving_tfs.csv,"""ZBTB4"",6.72862",PASS,kaynak OK; manuskript OK
+F05_PRDM2,Table 5,PRDM2 0.894/0.514/Δ+0.380,submission/tables/fatal_vs_surviving_tfs.csv,"""PRDM2"",0.89419",PASS,kaynak OK; manuskript OK
+F05_TRERF1,Table 5,TRERF1 −0.640/−0.988/Δ+0.348,submission/tables/fatal_vs_surviving_tfs.csv,"""TRERF1"",-0.63955",PASS,kaynak OK; manuskript OK
+D08_VIF_D,Table 8/§3.10/Table D1,Discovery VIF MHCII=1.11,submission/tables/preregistered_additional_tests_summary.csv,MHCII=1.11,PASS,kaynak OK; manuskript OK
+D08_VIF_B,Table 8/§3.10/Table D1,Bulk VIF MHCII=2.02,submission/tables/preregistered_additional_tests_summary.csv,MHCII=2.02,PASS,kaynak OK; manuskript OK
+D08_VIF_F,Table 8/§3.10/Table D1,Full logistic max VIF=1.67,submission/tables/preregistered_additional_tests_summary.csv,Max VIF=1.67,PASS,kaynak OK; manuskript OK
+D08_GAM_D,Table 8/§3.10/Table D1,GAM ΔR²=+0.1304 (discovery),submission/tables/preregistered_additional_tests_summary.csv,Delta R2=+0.1304,PASS,kaynak OK; manuskript OK
+D08_GAM_B,Table 8/§3.10/Table D1,GAM ΔR²=+0.0118 (bulk),submission/tables/preregistered_additional_tests_summary.csv,Delta R2=+0.0118,PASS,kaynak OK; manuskript OK
+D08_IDI,Table 8/§3.10/Table D1,IDI=+0.00004,submission/tables/preregistered_additional_tests_summary.csv,IDI = +0.00004,PASS,kaynak OK; manuskript OK
+D08_PERM,Table 8/§3.10/Table D1,permutation observed R²=0.2958,submission/tables/preregistered_additional_tests_summary.csv,Observed R2=0.2958,PASS,kaynak OK; manuskript OK
+G01a,Table S2 GATE 1,max |r|=0.144 (S_Imm–nCount),smoke_test/real_data/gate_results/GATE_REPORT.txt,0.14432565,PASS,kaynak OK; manuskript OK
+G01b,Table S2 GATE 1,IIRS_R–nCount r=0.095,smoke_test/real_data/gate_results/gate1_artifact_correlations.csv,0.094748,PASS,kaynak OK; manuskript OK
+G01c,Table S2 GATE 1,IIRS_R–nFeature r=0.088,smoke_test/real_data/gate_results/gate1_artifact_correlations.csv,0.087989,PASS,kaynak OK; manuskript OK
+G01d,Table S2 GATE 1,IIRS_R–mito r=−0.015,smoke_test/real_data/gate_results/gate1_artifact_correlations.csv,-0.014996,PASS,kaynak OK; manuskript OK
+G01e,Table S2 GATE 1,technical variance R²≤0.012,smoke_test/real_data/gate_results/gate1_tech_variance.csv,0.012,PASS,kaynak OK; manuskript OK
+G01f,Table S2 GATE 1,T/NK negative control TRUE,smoke_test/real_data/gate_results/GATE_REPORT.txt,T/NK negatif kontrol: TRUE,PASS,kaynak OK; manuskript OK
+G02a,Table S2 GATE 2,R²(IIRS_R~MS1)=0.353,smoke_test/real_data/gate_results/GATE_REPORT.txt,0.353,PASS,kaynak OK; manuskript OK
+G02b,Table S2 GATE 2,"r(S_Imm,S_Meta)=0.148",smoke_test/real_data/gate_results/GATE_REPORT.txt,0.148,PASS,kaynak OK; manuskript OK
+G02c,Table S2 GATE 2,PC1 loadings 0.57–0.59,smoke_test/real_data/gate_results/axis_pca_loadings.csv,0.59,PASS,kaynak OK; manuskript OK
+G03a,Table S2 GATE 3,R² 0.229 vs 0.820,submission/tables/falsification_decision_summary.csv,0.819548,PASS,kaynak OK; manuskript OK
+G04a,Table S2 GATE 4,deconvolution loss 24.1%,smoke_test/real_data/bulk_validation/gate4_results.csv,0.240953700818804,PASS,kaynak OK; manuskript OK
+G04b,Table S2 GATE 4,"β 3.67→2.78, p 0.32→0.46",submission/tables/gate4_results.csv,beta_iirs_unadj,PASS,kaynak OK; manuskript OK
+G04c,§4.1 GATE 4,76% variance retained after deconvolution,smoke_test/real_data/bulk_validation/gate4_results.csv,0.240953700818804,PASS,kaynak OK; manuskript OK
+PR01,§2.1,protocol SHA-256,submission/protocols/pre_registration_osf.md,,PASS,sha256=a2797909e8e8a8349761ef4c…; manuskript OK
+PR02,§2.1,protocol freeze 12 October 2026,submission/protocols/pre_registration_osf.md,"October 12, 2026",PASS,kaynak OK; manuskript OK
+PR03,§2.5,23 unique genes in the frozen panel,submission/protocols/frozen_gene_sets.json,,PASS,23 unique genes; manuskript OK
+T01,Abstract/§3.9,median −15.2 percentage points (5 pairs),smoke_test/real_data/transient/transient_paired_delta.csv,-0.151569,PASS,kaynak OK; manuskript OK
+T02,Abstract,decline in all five pairs,smoke_test/real_data/transient/transient_paired_delta.csv,-0.156988678277045,PASS,kaynak OK; manuskript OK
+T03,§3.9,range −6.1 to −15.7 points,smoke_test/real_data/transient/transient_paired_delta.csv,-0.0606256604879704,PASS,kaynak OK; manuskript OK
+T04,§3.9,MS1 median changed by +0.006,smoke_test/real_data/transient/transient_paired_delta.csv,0.005777,PASS,kaynak OK; manuskript OK
+X01,Table 7 H1,"median ρ(IIRS,CIITA)=−0.137 (n=6)",submission/tables/patient_ciita_rhos.csv,,PASS,median=-0.1372 (n=6); manuskript OK
+X02_P25,Table 3 MS1,P25 MS1=0.80,submission/tables/patient_ms1_means.csv,0.797965942975431,PASS,kaynak OK; manuskript OK
+X02_NSES,Table 3 MS1,NSES MS1=0.64,submission/tables/patient_ms1_means.csv,0.640230640806524,PASS,kaynak OK; manuskript OK
+X02_P50,Table 3 MS1,P50 MS1=0.77,submission/tables/patient_ms1_means.csv,0.774074677264271,PASS,kaynak OK; manuskript OK
+X02_S3,Table 3 MS1,S3 MS1=0.63,submission/tables/patient_ms1_means.csv,0.625542049536927,PASS,kaynak OK; manuskript OK
+X02_S2,Table 3 MS1,S2 MS1=0.60,submission/tables/patient_ms1_means.csv,0.603053653757595,PASS,kaynak OK; manuskript OK
+X02_HC1,Table 3 MS1,HC1 MS1=0.46,submission/tables/patient_ms1_means.csv,0.458498397572996,PASS,kaynak OK; manuskript OK
+X02_HC2,Table 3 MS1,HC2 MS1=0.52,submission/tables/patient_ms1_means.csv,0.523288678791124,PASS,kaynak OK; manuskript OK
+L01,§4.6 Limitation,donor-level n=65 (29 septic),submission/tables/scp548_donor_level_reanalysis.csv,n=65 donör,PASS,kaynak OK; §4.6 paragrafı OK
+L02,§4.6 Limitation,sepsis-only n=29 donors,submission/tables/scp548_donor_level_reanalysis.csv,n=29 sepsis donörü,PASS,kaynak OK; §4.6 paragrafı OK
+L03,§4.6 Limitation,donor-level R²=0.727 (in-sample),submission/tables/scp548_donor_level_reanalysis.csv,0.727476803981883,PASS,kaynak OK; §4.6 paragrafı OK
+L04,§4.6 Limitation,donor-level LODO R²=0.697,submission/tables/scp548_donor_level_reanalysis.csv,0.696646323547406,PASS,kaynak OK; §4.6 paragrafı OK
+L05,§4.6 Limitation,overlap-matched null 95th pct 0.607,submission/tables/scp548_donor_level_reanalysis.csv,0.607290299583973,PASS,kaynak OK; §4.6 paragrafı OK
+L06,§4.6 Limitation,overlap-matched null p=0.005,submission/tables/scp548_donor_level_reanalysis.csv,0.004995004995005,PASS,kaynak OK; §4.6 paragrafı OK
+L07,§4.6 Limitation,disjoint-panel LODO R²=0.449,submission/tables/scp548_donor_level_reanalysis.csv,0.449348937842036,PASS,kaynak OK; §4.6 paragrafı OK
+L08,§4.6 Limitation,disjoint-panel null p=0.136,submission/tables/scp548_donor_level_reanalysis.csv,0.135864135864136,PASS,kaynak OK; §4.6 paragrafı OK
+L09,§4.6 Limitation,split-half r=0.999,submission/tables/scp548_donor_level_reanalysis.csv,0.998617092771784,PASS,kaynak OK; §4.6 paragrafı OK
+L10,§4.6 Limitation,"panel shrinkage 23→20, 12→9 genes",submission/tables/scp548_donor_level_reanalysis.csv,"IIRS 23→20, MS1 12→9",PASS,kaynak OK; §4.6 paragrafı OK

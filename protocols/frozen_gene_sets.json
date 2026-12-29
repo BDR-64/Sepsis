@@ -1,0 +1,85 @@
+{
+  "protocol_version": "1.0-pre-registered",
+  "freeze_date": "2026-10-12",
+  "gene_sets": {
+    "MHCII_score": {
+      "description": "Antigen presentation & HLA-DR loss module",
+      "genes": [
+        "HLA-DRA",
+        "HLA-DRB1",
+        "HLA-DRB5",
+        "HLA-DQA1",
+        "HLA-DQB1",
+        "HLA-DPA1",
+        "HLA-DPB1",
+        "CD74",
+        "CIITA"
+      ]
+    },
+    "MS1_score": {
+      "description": "Established Reyes et al. 2020 Nature Medicine MS1 sepsis monocyte state",
+      "genes": [
+        "RETN",
+        "ALPL",
+        "CD177",
+        "ANXA3",
+        "ARG1",
+        "IL1R2",
+        "S100A12",
+        "S100A8",
+        "S100A9",
+        "MMP8",
+        "LCN2",
+        "PADI4"
+      ]
+    },
+    "GLYC_score": {
+      "description": "Glycolysis and metabolic reprogramming under hypoxia",
+      "genes": [
+        "SLC2A1",
+        "SLC2A3",
+        "HK2",
+        "PFKP",
+        "ALDOA",
+        "GAPDH",
+        "PGK1",
+        "PKM",
+        "LDHA",
+        "HIF1A"
+      ]
+    },
+    "ALARM_score": {
+      "description": "Endogenous alarmins and danger-associated molecular patterns (DAMPs)",
+      "genes": [
+        "S100A8",
+        "S100A9",
+        "S100A12",
+        "HMGB1",
+        "NAMPT",
+        "IL1B",
+        "CLEC5A"
+      ]
+    },
+    "NEGREG_score": {
+      "description": "Immune checkpoint and negative feedback inhibitory mediators",
+      "genes": [
+        "CD274",
+        "HAVCR2",
+        "IL10",
+        "TGFB1",
+        "SOCS3",
+        "TNFAIP3"
+      ]
+    }
+  },
+  "composite_scores": {
+    "IIRS_raw": {
+      "formula": "Union(GLYC_score, ALARM_score, NEGREG_score)",
+      "genes": [
+        "SLC2A1", "SLC2A3", "HK2", "PFKP", "ALDOA", "GAPDH", "PGK1", "PKM", "LDHA", "HIF1A",
+        "S100A8", "S100A9", "S100A12", "HMGB1", "NAMPT", "IL1B", "CLEC5A",
+        "CD274", "HAVCR2", "IL10", "TGFB1", "SOCS3", "TNFAIP3"
+      ]
+    }
+  }
+}

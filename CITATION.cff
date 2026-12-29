@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or these result tables, please cite the manuscript and the archived release."
+type: software
+title: "AG-SEPSIS: analysis code, frozen protocol and result tables for the IIRS sepsis monocyte study"
+version: 1.0.0
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/BDR-64/Sepsis"
+url: "https://github.com/BDR-64/Sepsis"
+authors:
+  - family-names: Açıkgöz
+    given-names: Abdullah
+    affiliation: "Urology, VM Medical Park Hospital, Samsun, Türkiye"
+  - family-names: Leblebicioğlu
+    given-names: Hakan
+    affiliation: "Infectious Disease, VM Medical Park Hospital, Samsun, Türkiye"
+  - family-names: Bedir
+    given-names: Abdulkerim
+    affiliation: "Central Laboratory, VM Medical Park Hospital, Samsun, Türkiye"
+keywords:
+  - sepsis
+  - immunoparalysis
+  - monocytes
+  - HLA-DR
+  - immunometabolism
+  - single-cell RNA sequencing
+identifiers:
+  - type: doi
+    value: 10.17605/OSF.IO/EZKGA
+    description: "OSF pre-registration (retrospective; protocol v1.0 frozen 12 October 2026)"

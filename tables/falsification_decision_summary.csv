@@ -1,0 +1,10 @@
+"Metric","Value"
+"Raw_Spearman_rho_MS1",0.868124929937363
+"Resid_Spearman_rho_MS1",-0.0144702497375509
+"Orthogonality_Passed",1
+"Model_R2_Explained",0.819548556271706
+"Base_Model_AUC",0.549449858857598
+"Full_Model_AUC",0.561855102352292
+"Delta_AUC",0.012405243494694
+"DeLong_P_Value",3.04358215333158e-05
+"PreRegistered_Incremental_Passed",0

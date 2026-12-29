@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>IIRS Manuscript Draft</title>
+<style>
+  @page {
+    size: A4;
+    margin: 2.5cm 2cm;
+    @bottom-center { content: counter(page); font-size: 9pt; color: #666; }
+  }
+  body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: 11pt;
+    line-height: 1.6;
+    color: #222;
+    max-width: 100%;
+  }
+  h1 { font-size: 16pt; text-align: center; margin-bottom: 0.3em; color: #1a1a2e; }
+  h2 { font-size: 13pt; color: #16213e; border-bottom: 1px solid #ccc; padding-bottom: 4px; margin-top: 1.5em; }
+  h3 { font-size: 11.5pt; color: #0f3460; margin-top: 1.2em; }
+  .authors { text-align: center; font-size: 10.5pt; color: #444; margin-bottom: 0.5em; }
+  .affiliations { text-align: center; font-size: 9.5pt; color: #666; margin-bottom: 1em; font-style: italic; }
+  .correspondence { text-align: center; font-size: 9pt; color: #888; margin-bottom: 2em; }
+  .abstract-box {
+    background: #f8f9fa;
+    border-left: 4px solid #1a1a2e;
+    padding: 12px 16px;
+    margin: 1em 0;
+    font-size: 10.5pt;
+  }
+  .abstract-box h2 { border: none; margin-top: 0; font-size: 12pt; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 9.5pt;
+    margin: 1em 0;
+  }
+  table th {
+    background: #1a1a2e;
+    color: white;
+    padding: 6px 8px;
+    text-align: left;
+    font-weight: 600;
+  }
+  table td {
+    border-bottom: 1px solid #ddd;
+    padding: 5px 8px;
+  }
+  table tr:nth-child(even) { background: #f8f9fa; }
+  .figure-container {
+    text-align: center;
+    margin: 1.5em 0;
+    page-break-inside: avoid;
+  }
+  .figure-container img {
+    max-width: 90%;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+  }
+  .figure-caption {
+    font-size: 9.5pt;
+    color: #555;
+    margin-top: 6px;
+    text-align: left;
+    padding: 0 2em;
+  }
+  .figure-caption strong { color: #1a1a2e; }
+  sup { font-size: 8pt; }
+  .ref-list { font-size: 9.5pt; }
+  .ref-list li { margin-bottom: 4px; }
+  .keyword-box { font-size: 10pt; color: #333; margin-bottom: 1em; }
+  .keyword-box strong { color: #1a1a2e; }
+  code { font-family: 'Courier New', monospace; font-size: 9.5pt; background: #f0f0f0; padding: 1px 0; border-radius: 2px; }
+  .nowrap { white-space: nowrap; }
+  .eq { text-align: center; margin: 0.8em 0; font-style: italic; }
+  .page-break { page-break-before: always; }
+  .highlight-result { background: #e8f5e9; padding: 8px 12px; border-left: 4px solid #4caf50; margin: 1em 0; font-size: 10pt; }
+  .negative-result { background: #fff3e0; padding: 8px 12px; border-left: 4px solid #ff9800; margin: 1em 0; font-size: 10pt; }
+</style>
+<style>
+@page { size: A4; margin: 16mm 14mm; }
+.page-break { display: none !important; }
+h2 { break-before: page; page-break-before: always; }
+.abstract-box h2, #introduction { break-before: auto; page-break-before: auto; }
+body { font-family: 'Times New Roman', Georgia, serif; }
+.figure-container, .negative-result, .highlight-result, table { page-break-inside: avoid; }
+h3 { break-after: avoid; page-break-after: avoid; }
+.keep { break-inside: avoid; page-break-inside: avoid; }
+tr { page-break-inside: avoid; }
+#table-s3 { break-before: page; page-break-before: always; }
+h3.supp { break-before: page; page-break-before: always; }
+</style>
+</head>
+<body>
+
+<!-- TITLE PAGE -->
+<h1>An Immunoparalytic Immunometabolic Regulatory State (IIRS) in Human Sepsis Monocytes:<br>
+A Pre-Specified Single-Cell Transcriptomic Falsification Study</h1>
+
+<div class="authors">
+Abdullah Açıkgöz<sup>1</sup>, Hakan Leblebicioğlu<sup>2</sup>, Abdulkerim Bedir<sup>3</sup>
+</div>
+<div class="affiliations">
+<sup>1</sup> Urology, VM Medical Park Hospital, Samsun, Türkiye <br>
+<sup>2</sup> Infectious Disease, VM Medical Park Hospital, Samsun, Türkiye <br>
+<sup>3</sup> Central Laboratory, VM Medical Park Hospital, Samsun, Türkiye
+</div>
+<div class="correspondence">
+<sup>*</sup>Corresponding author: [name and e-mail to be completed before submission]
+</div>
+
+<!-- ABSTRACT -->
+<div class="abstract-box">
+<h2>Abstract</h2>
+<p>Monocytes in sepsis lose surface HLA-DR, and the metabolic reprogramming that accompanies that loss could be an autonomous regulatory state or part of the established MS1 phenotype. Using a protocol locked before analysis, we asked whether a partly orthogonal “Immunoparalytic Immunometabolic Regulatory State” (IIRS) exists in human sepsis monocytes. A 23-gene composite was scored in 58,557 SCP548 monocytes and 12,133 GSE167363 monocytes, regressed on MS1 and MHC-II, and the residual tested against pre-specified criteria covering partial correlation, collinearity, mortality discrimination, gene permutation, non-linearity, ambient RNA and transcription-factor regulons. In bulk whole blood, the composite was tested for incremental prognostic value in GSE65682 (479 patients, 114 deaths). The residual was partly orthogonal in discovery, but the orthogonal share depended on the scoring rule and did not replicate under matched scoring. No regulator survived correction at the donor level, and IIRS added no prognostic information beyond existing scores. IIRS is a reproducible transcriptional signature whose independence from MS1 is not established; testing whether the state is biologically distinct will require cell-type-resolved measurement.</p>
+</div>
+
+<div class="keyword-box">
+<strong>Keywords:</strong> sepsis, immunoparalysis, monocytes, HLA-DR, immunometabolism, single-cell RNA-seq
+</div>
+
+<!-- INTRODUCTION -->
+<h2 id="introduction">1. Introduction</h2>
+
+<p>Sepsis is still the leading cause of death in intensive care units worldwide, and immunoparalysis, the profound immune suppression that follows the initial inflammatory response, is one of the main determinants of late mortality.<sup>1,2</sup> Its most-used monocyte marker is loss of surface HLA-DR, which follows downregulation of MHC class II genes and of their master transactivator CIITA.<sup>3</sup></p>
+
+<p>Reyes et al. (2020) published the first single-cell atlas of human sepsis blood and defined the MS1 monocyte state, marked by high <em>RETN</em>, <em>ALPL</em>, <em>CD177</em>, <em>ARG1</em> and the calprotectin subunits <em>S100A8</em>/<em>S100A9</em>.<sup>4</sup> Around the same time, work on monocyte metabolism pointed to a Warburg-like glycolytic shift, at least partly HIF-1α dependent, as a contributor to monocyte dysfunction in sepsis.<sup>5,6</sup></p>
+
+<p>What none of this settles is a simpler question: <strong>is the immunometabolic alarm program of sepsis monocytes an autonomous regulatory state, or a downstream consequence of MHC-II loss and MS1?</strong></p>
+
+<p>We answered it with a locked-protocol falsification design rather than data-driven discovery. Gene panels, statistical thresholds and decision criteria were frozen before the discovery cohort was analysed (protocol v1.0, 12 October 2026; registration status and the deviations table are in Section 2.1), so that a negative result is as informative as a positive one: under H<sub>0</sub> the design can fail, and it can fail cleanly. The obvious cost is that we could not follow the data where they led; the benefit is that the criteria could not move with the results.</p>
+
+<h3>1.1 Hypotheses and Falsification Matrix</h3>
+
+<p>We specified five hypotheses prior to data analysis. The decision rules are <em>not</em> mutually exclusive by construction — the H<sub>1</sub> CIITA rule can, in principle, be co-satisfied with the H<sub>2</sub> clinical-inertness rule — so each hypothesis is adjudicated independently against its own rule, any co-satisfaction is reported explicitly rather than resolved by fiat, and the rule → observed → verdict adjudication is given in Table 4 (Section 4.2):</p>
+
+<table>
+<tr><th>Hypothesis</th><th>Description</th><th>Decision Rule</th></tr>
+<tr><td><strong>H<sub>0</sub></strong></td><td>IIRS is entirely collinear with MS1 + MHC-II + SOFA. No orthogonal variance.</td><td>|partial ρ| ≥ 0.40 and ΔAUC ≤ 0.03</td></tr>
+<tr><td><strong>H<sub>1</sub></strong></td><td>CIITA epistasis: any metabolic signal is strictly downstream of CIITA loss.</td><td>ρ(IIRS, CIITA) &lt; −0.60</td></tr>
+<tr><td><strong>H<sub>2</sub></strong></td><td>Clinically inert epiphenomenon: orthogonality exists but no mortality association.</td><td>|partial ρ| &lt; 0.40 but prognostic p &gt; 0.05</td></tr>
+<tr><td><strong>H<sub>3</sub></strong></td><td>MS1 sub-variant: correlates with mortality but remains tightly MS1-linked.</td><td>|partial ρ| ≥ 0.40 but prognostic p &lt; 0.05</td></tr>
+<tr><td><strong>H<sub>4</sub></strong></td><td>True autonomous IIRS: orthogonal, driven by CIITA-independent regulons, prognostically significant across cohorts.</td><td>|partial ρ| &lt; 0.40, ΔAUC &gt; 0.03, p &lt; 0.05 in validation, <em>and</em> top regulon drivers CIITA-independent</td></tr>
+</table>
+
+<p style="font-size:9.5pt; color:#444;"><strong>Joint reading of the orthogonality limb (added after external review; no rule changed).</strong> Because |partial ρ| alone is near-tautological in-sample (footnote ii), every rule whose Decision Rule cell contains |partial ρ| is adjudicated <em>jointly</em> with the non-tautological variance share 1−R²: the orthogonality limb counts as satisfied only while R² &lt; 0.80 (≥20% orthogonal variance) — the same 0.80 floor implemented post hoc as GATE 2/3 (Table S2), applied there to R²(IIRS<sub>R</sub> ~ MS1). Under this joint reading the discovery cohort satisfies the limb (R²=0.229) while the validation cohort does not under the executed scoring (R²=0.820 → GATE 3 FAIL); Table 4 reports both quantities and restricts autonomy claims to the discovery cohort.</p>
+
+<p style="font-size:9.5pt; color:#444;"><strong>How the rules are defined and read (Section 1.1 footnotes).</strong>
+(i) In this manuscript <em>partial ρ</em> denotes the in-sample Spearman rank correlation ρ(IIRS<sub>resid</sub>, MS1) between the OLS residual and one of its own regressors; the protocol's literal wording — the conditional rank correlation ρ(IIRS<sub>resid</sub>, MS1 | MHC-II[, SOFA]) — was additionally computed as a sensitivity and is reported in Section 2.6 (all values &lt; 0.40).
+(ii) Because an in-sample OLS residual is exactly uncorrelated (Pearson <em>r</em>≡0) with its predictors by construction, |partial ρ|&lt;0.40 is nearly guaranteed to hold; the rule must therefore always be read together with the non-tautological variance share (1−R²), which is enforced separately through post-hoc GATE 2/3 (Table S2) with the explicit floor R² &lt; 0.80 — the joint reading given above.
+(iii) The residual model is <em>re-estimated within each cohort</em> (discovery, single-cell validation, bulk); no coefficients are transferred across cohorts (an out-of-sample transfer is reported as a sensitivity in Section 3.4).
+(iv) "Prognostic p" denotes the DeLong p-value for ΔAUC (the primary prognostic gate); Cox and log-rank p-values are concordant supporting tests, and IDI&gt;0.02 (protocol §4) is an additional incremental-benefit diagnostic (Section 3.10). The protocol-named H<sub>4</sub> regulon limb has no numeric threshold: it is evaluated qualitatively as “top drivers are CIITA-independent” (Table 2).
+(v) Intermediate outcomes covered by no rule (e.g., p&lt;0.05 with ΔAUC≤0.03) are reported as “no rule satisfied” rather than assigned to a hypothesis. The orthogonality limb was adjudicated in the discovery cohort with the validation cohort reported alongside (both &lt;0.40).
+(vi) SOFA was unavailable in these cohorts, so the fitted model omitted the SOFA term (Table S8; Limitation iii) although the H<sub>0</sub> description retains the protocol wording. The empirical adjudication of H<sub>0</sub>–H<sub>4</sub> therefore evaluates <em>transcriptomic</em> orthogonality (MS1 + MHC-II), not <em>clinico-transcriptomic</em> orthogonality (MS1 + MHC-II + SOFA).
+(vii) The H<sub>1</sub> rule ρ(IIRS, CIITA) &lt; −0.60 is evaluated at the <em>cell level</em> (pooled stratified subsample of 1,800 GSE167363 monocytes) with IIRS = IIRS<sub>resid</sub> and CIITA = CollecTRI/decoupleR ULM regulon activity (ρ = −0.157, rank 634/707; Section 3.6); the patient-level median across the seven donors (ρ = −0.137, Table 4) is reported alongside. Both are an order of magnitude weaker than the −0.60 threshold, so the verdict is insensitive to which variant is used. Because CIITA is itself one of the nine MHC-II panel genes, part of its linear variance is removed before the correlation is taken; the test is therefore conservative — biased <em>against</em> triggering H<sub>1</sub>.</p>
+
+<!-- METHODS -->
+<div class="page-break"></div>
+<h2>2. Materials and Methods</h2>
+
+<h3>2.1 Study Design, Pre-Registration, and Deviations</h3>
+<p>This study was designed as a pre-specified computational re-analysis. All gene sets, statistical models, and falsification thresholds were frozen before accessing any expression matrices: protocol <strong>version 1.0 ("Locked / Pre-Analysis Freeze") is dated 12 October 2026</strong> and predates the first analysis run (13 October 2026). The frozen protocol is included as <code>protocols/pre_registration_osf.md</code> (SHA-256: <code>a2797909e8e8a8349761ef4ca08219c004beb44e5dd0c72a1dead255791a7135</code>), with the gene panels additionally frozen in machine-readable JSON (<code>protocols/frozen_gene_sets.json</code>; Supplementary Protocol S1).</p>
+<p><strong>Registration status.</strong> The protocol is registered on the Open Science Framework (OSF): <a href="https://osf.io/ezkga/">https://osf.io/ezkga/</a>, DOI 10.17605/OSF.IO/EZKGA, registered on 29 December 2026. The registration is <em>retrospective</em>: the internal pre-analysis freeze (protocol v1.0, 12 October 2026) predates the first analysis run (13 October 2026), whereas the OSF record was created on 29 December 2026, after the analyses and the first manuscript draft were complete. The registration timestamp is therefore reported separately from the pre-analysis freeze date and is not presented as the latter. Protocol v1.0 (12 October 2026) is the version archived with the registration; every claim of "pre-registration" in this manuscript refers to the internal pre-analysis freeze documented above, for which the OSF record now provides the third-party timestamped registry entry. The deviations table also records analyses that the protocol left open (scoring algorithm, model covariates) and post-hoc corrections made after external review (outcome strata labels; Section 2.3).</p>
+<p><strong>Deviations from the frozen protocol (Table S8).</strong> The kill-gate (Section 2.9), trajectory/transient-state (Sections 2.10, 3.9) and deconvolution (Section 3.8, GATE 4) analyses were <em>not</em> part of protocol v1.0. They are post-hoc, exploratory addenda and are labelled as such wherever they appear. Analyses that were frozen in protocol v1.0 are listed as pre-specified (locked-protocol); departures from the frozen specification are listed as deviations.</p>
+
+<p><strong>Ethics, consent and reporting.</strong> This study is a secondary analysis of publicly deposited, de-identified data; no new participants were recruited and no identifiable information was accessed. Ethics approval and informed consent for every cohort were obtained by the original investigators and are reported in the source publications (SCP548 [4]; GSE167363 [12]; GSE65682 [14]; GSE216009 [21]). Because only de-identified public data were re-analysed, no additional institutional ethics approval or participant consent was required for the present work, which was conducted in accordance with the Declaration of Helsinki.</p>
+
+<h3>2.2 Discovery Cohort: SCP548 [4]</h3>
+<p>Single-cell RNA sequencing data were obtained from the Broad Institute Single Cell Portal (accession SCP548), comprising the original dataset described in Reyes et al., <em>Nature Medicine</em> 2020. This dataset includes peripheral blood mononuclear cells (PBMCs) from patients with bacterial sepsis (Bac-SEP), urological sepsis (Int-URO, URO), leukocyte urinary tract infection (Leuk-UTI), ICU-sepsis (ICU-SEP), ICU-no-sepsis (ICU-NoSEP), and healthy controls.</p>
+
+<p>Using the original study's published quality-control filtering and cell-type annotations (no additional numeric QC thresholds were applied in this analysis), <strong>58,557 monocytes</strong> were retained across 7 clinical cohorts. Cell-type annotations from the original study were used to isolate the monocyte population, further classified into MS1–MS4 sub-states.</p>
+
+<h3>2.3 Validation Cohort: GSE167363</h3>
+<p>GSE167363 (Qiu et al. 2021<sup>12</sup>) comprises PBMCs from 7 donors: 5 sepsis patients sampled at two time points (0 h and 6 h post-recognition, 12 samples in total) and 2 healthy controls sampled once. Of the sepsis patients, three (P25, S2, S3) survived and two (NSES, P50) died within 28 days. Monocytes were processed by three parallel pipelines on the same 12 libraries, both starting from mitochondrial/feature QC but with pipeline-specific thresholds: (a) the <em>marker-gated pipeline</em> filters 500 ≤ nFeature ≤ 4000 and ≤10% mitochondrial transcripts, then applies a strict per-cell gate — expression &gt; 0.5 of CD14, FCGR3A or MS4A7 <em>and</em> zero detected CD3D, CD19 and PPBP transcripts — yielding <strong>12,133 marker-gated monocytes</strong> for the frozen-panel scoring, residual modelling and regulon analyses (Sections 2.5–2.7); (b) the <em>re-clustering pipeline</em> filters nFeature &gt; 300 and &lt;15% mitochondrial transcripts with per-sample scDblFinder doublet removal, selects monocytes at the cluster level (clusters in which &gt;50% of cells express LYZ, CD14 or FCN1), and re-normalizes and integrates with Harmony (batch = patient), retaining <strong>14,841</strong> monocytes for the kill gates and trajectory analyses (Sections 2.9–2.10). Pipeline (b) retains <em>more</em> cells despite doublet removal because monocyte identity is decided per cluster — cells with detectable ambient lymphoid transcripts are not disqualified — whereas pipeline (a)'s per-cell AND gate excludes any such cell; the count difference is therefore a gating-stringency difference, not a doublet-removal artifact. (c) the <em>cluster-structure pipeline</em> (Sections 2.11, 3.12) applies the same feature and mitochondrial QC without per-cell marker gating and without integration (no Harmony), clusters the 12 libraries at resolution 0.4 into 20 clusters and retains <strong>12,171</strong> monocytes; it exists only because the ambient-RNA and occupancy analyses need cluster structure that neither (a)'s per-cell AND gate nor (b)'s Harmony integration preserves, and no frozen-panel result other than Section 3.12 and Supplementary Table S3 is computed on it. Pipeline-specific counts are stated wherever they differ. Three outcome strata are used throughout: <strong>Control</strong> (HC1, HC2), <strong>Fatal</strong> (NSES, P50) and <strong>Surviving</strong> (P25, S2, S3); the stratum labels were corrected post hoc after external review (Table S8). This cohort served as the within-platform validation of the frozen module scores and of residual orthogonality. Because only two patients died, <strong>all statistics derived from this cohort are descriptive or cell-level only</strong>; no patient-level mortality inference (ROC, Cox) is drawn from it, and the pre-specified within-cohort prognostic test was infeasible and replaced by descriptive patient-level quantities (Section 3.5, Table S8).</p>
+<p><strong>IIRS<sub>R</sub> (axis score).</strong> In addition to the frozen 23-gene composite, the validation pipeline computes a cell-level axis score <em>IIRS<sub>R</sub></em> = mean(S<sub>Imm</sub>, S<sub>Meta</sub>, S<sub>TF</sub>), where S<sub>Imm</sub> = z[UCell(IP<sub>pos</sub>)] − z[UCell(IP<sub>neg</sub>)], S<sub>Meta</sub> = z[UCell(glycolysis)] − z[UCell(OXPHOS)] and S<sub>TF</sub> = z[UCell(TF-high)] − z[UCell(CIITA)]; z denotes within-cohort standardization. Constituent panels: IP<sub>pos</sub> = <em>S100A8, S100A9, RETN, FCN1, CD163, PLAUR, IL1RN, LGALS3</em>; IP<sub>neg</sub> = <em>HLA-DRA, HLA-DRB1, HLA-DPA1, HLA-DPB1, CD74, CIITA</em>; glycolysis = <em>HK2, PFKP, ENO1, PGK1, PKM, LDHA, SLC2A3</em>; OXPHOS = <em>NDUFA1, NDUFA4, NDUFB8, COX5A, COX6C, ATP5F1A, ATP5MC1</em>; TF-high = <em>HIF1A, STAT3, CEBPB, IRF7, NFKB1</em>. The binary <strong>IIRS-hi</strong> label (the “IIRS-hi fraction” of Figures S8B/S9A) marks cells above the <em>median</em> of all three axes (at-least-3 rule); the quartile percentages of Section 3.9 are the fraction of cells within each pseudotime quartile that carry this label. IIRS<sub>R</sub> is signed and continuous at the cell level; a patient's IIRS<sub>R</sub> is the mean of its cells (Table S5). It is a post-hoc axis score built on UCell<sup>17</sup> and is analytically distinct from the pre-specified IIRS<sub>raw</sub>/IIRS<sub>resid</sub> pair: every analysis that uses IIRS<sub>R</sub> (GATE 1–2, Table S5, Section 3.9) is labelled accordingly, and GATE 2's reduction metric is R²(IIRS<sub>R</sub> ~ MS1) (Table S2).</p>
+
+<h3>2.4 External Bulk Validation: GSE65682 (Dutch MARS Consortium)</h3>
+<p>GSE65682 is the whole-blood bulk microarray cohort of the Dutch <strong>M</strong>olecular diagnosis and <strong>R</strong>isk stratification of <strong>S</strong>epsis (MARS) consortium (Scicluna et al. 2017<sup>14</sup>; Affymetrix Human Genome U219). The processed matrix contains 802 arrays, of which <strong>479 sepsis patients with 28-day outcome annotation (114 deaths, 23.8% mortality)</strong> enter all prognostic models; the remaining 323 arrays lack 28-day outcome annotation and are excluded from prognostic models (they are included in the residual-model and VIF fits of Sections 2.6/3.10, which is why those VIFs differ from the mortality-model VIFs). The cohort's Mars1–Mars4 genomic endotypes (Supplementary Figure S3) provide an independent test of whether single-cell-derived IIRS signals translate to bulk-resolution transcriptomics.</p>
+
+<h3>2.5 Pre-Frozen Gene Panels</h3>
+<p>Five gene modules were defined before analysis:</p>
+
+<table>
+<tr><th>Module</th><th>Genes</th><th>Rationale</th></tr>
+<tr><td><strong>MHC-II</strong></td><td><em>HLA-DRA, HLA-DRB1, HLA-DRB5, HLA-DQA1, HLA-DQB1, HLA-DPA1, HLA-DPB1, CD74, CIITA</em></td><td>Antigen presentation & HLA-DR loss</td></tr>
+<tr><td><strong>MS1</strong></td><td><em>RETN, ALPL, CD177, ANXA3, ARG1, IL1R2, S100A12, S100A8, S100A9, MMP8, LCN2, PADI4</em></td><td>Established MS1 monocyte state [4]</td></tr>
+<tr><td><strong>Glycolysis (GLYC)</strong></td><td><em>SLC2A1, SLC2A3, HK2, PFKP, ALDOA, GAPDH, PGK1, PKM, LDHA, HIF1A</em></td><td>Warburg-like metabolic reprogramming</td></tr>
+<tr><td><strong>Alarmin (ALARM)</strong></td><td><em>S100A8, S100A9, S100A12, HMGB1, NAMPT, IL1B, CLEC5A</em></td><td>DAMPs and endogenous danger signals</td></tr>
+<tr><td><strong>Neg. Regulation (NEGREG)</strong></td><td><em>CD274, HAVCR2, IL10, TGFB1, SOCS3, TNFAIP3</em></td><td>Immune checkpoint / negative feedback</td></tr>
+</table>
+
+<p>The composite IIRS<sub>raw</sub> score was computed as the union of GLYC, ALARM, and NEGREG panels (23 unique genes). <strong>Scoring</strong> (protocol v1.0 fixed the panels but not the scoring algorithm; executed as follows): per-gene z-standardization followed by the mean of z-scores in the discovery (SCP548) and bulk (GSE65682) cohorts; Seurat's AddModuleScore (nbin=24, control=100, seed=42) in the single-cell validation cohort; UCell<sup>17</sup> rank-based scores are used only for the IIRS<sub>R</sub> axis score of Section 2.3. Scores are therefore not bounded in [0,1] and may be negative. This per-cohort method difference is documented in Table S8 and is quantitatively important for the cross-cohort variance comparison (Section 3.4).</p>
+<p><strong>Panel overlap (disclosed).</strong> Three alarmin genes — <em>S100A8</em>, <em>S100A9</em> and <em>S100A12</em> — occur in both the MS1 predictor panel (3/12 genes) and the ALARM sub-panel (3/7 genes) of the composite, i.e. 3/23 of IIRS<sub>raw</sub>. Because the panels were frozen under the circularity rule they were not altered; the structural consequences of this shared-feature coupling (predictor and outcome share three highly variable transcripts) are quantified in the post-hoc disjoint-panel sensitivity — a 20-gene composite with the three shared genes removed (Section 3.4) — and in Limitation vii.</p>
+
+<h3>2.6 Orthogonal Residual Modeling</h3>
+<p>To isolate the unconfounded immunometabolic signal, we regressed the raw composite score against established drivers:</p>
+
+<div class="eq">
+IIRS<sub>raw,i</sub> = β<sub>0</sub> + β<sub>1</sub>·MHCII<sub>i</sub> + β<sub>2</sub>·MS1<sub>i</sub> + ε<sub>i</sub>
+</div>
+
+<p>The residual IIRS<sub>resid,i</sub> = ε<sub>i</sub> represents the variance in the immunometabolic signal that cannot be explained by MHC-II loss or the MS1 state. This design ensures that any remaining signal is, by construction, orthogonal to previously established mechanisms <em>on the linear (Pearson) scale in-sample</em>. The OLS model is re-estimated independently within each cohort; the executed orthogonality statistic <em>partial ρ</em> is the in-sample Spearman rank correlation ρ(IIRS<sub>resid</sub>, MS1) (definitions and interpretation in Section 1.1). Because OLS with an intercept forces Pearson <em>r</em>≡0 between the residual and its regressors in the fitting sample, the executed statistic is non-zero only through rank-level non-monotonicity; the protocol-worded conditional rank correlation ρ(IIRS<sub>resid</sub>, MS1 | MHC-II), computed as a sensitivity, is 0.255 (discovery), −0.003 (validation, executed scoring) and 0.042 (bulk) — all below 0.40 (<code>results/tables/sensitivity_summary.csv</code>).</p>
+
+<h3>2.7 Transcription Factor Regulon Analysis</h3>
+<p>To identify master regulatory drivers of the orthogonal IIRS<sub>resid</sub>, we performed transcription factor (TF) activity inference using the decoupleR framework<sup>15</sup> with the CollecTRI regulatory network<sup>16</sup>. Single-cell TF activity scores were computed via univariate linear modeling (ULM) for <strong>707 TFs</strong> with ≥5 target genes represented in the expression matrix (33,696 network edges after filtering). To avoid donor-composition imbalance, TF activities were computed on a <strong>stratified subsample of ≤600 cells per outcome stratum (n=1,800 cells</strong> from the 12,133 monocytes; three strata, Section 2.3). Spearman rank correlations between TF activity and IIRS<sub>resid</sub> were computed across those cells in GSE167363, with Benjamini–Hochberg false discovery rate (FDR) correction across all 707 TFs. All such cell-level correlations and FDRs are <strong>descriptive effect-size rankings</strong> (cells from 7 donors are not independent — pseudoreplication); no patient-level inference is drawn from them (Section 3.6). As an exploratory donor-level sensitivity, TF activities were averaged within each donor (pseudobulk by mean) and correlated with donor-mean IIRS<sub>resid</sub> across the seven donors, with leave-one-donor-out re-ranking of all regulators; the donor-level matrix retained 738 regulators at the same ≥5-target filter (707 in the cell-level ULM; Section 3.6), and these analyses carry no inferential claim.</p>
+
+<h3>2.8 Prognostic Assessment</h3>
+<p>Incremental prognostic value was assessed via:</p>
+<ul>
+<li>Base model: logistic regression with age + sex + MS1<sub>score</sub> + MHCII<sub>score</sub></li>
+<li>Full model: logistic regression with age + sex + MS1<sub>score</sub> + MHCII<sub>score</sub> + IIRS<sub>resid</sub></li>
+<li>ΔAUC computed with the DeLong test for paired ROC curve comparison (the primary prognostic gate; Section 1.1)</li>
+<li>IDI computed on the same base/full pair (protocol §4; Section 3.10)</li>
+ <li>Cox proportional hazards regression adjusted for age, sex, MS1 and MHC-II (IIRS<sub>resid</sub> as a continuous term) and Kaplan–Meier analysis stratified at the median IIRS<sub>resid</sub>, for external validation</li>
+ <li>Uncertainty: percentile 95% confidence intervals from 2,000 patient-level bootstrap resamples with base and full models refitted in each; Brier score, calibration slope and calibration-in-the-large evaluated out-of-bag in the same resamples (calibration slope from logistic recalibration of the linear predictor; calibration-in-the-large from an intercept-only model with the linear predictor as offset); for Figure 3B, each patient's out-of-bag prediction is the mean over the resamples in which that patient was held out, deciles are formed on these averaged predictions, and observed versus mean predicted risk is plotted with Wald 95% intervals</li>
+ </ul>
+<p>Age and sex were included as standard clinical covariates; protocol v1.0 fixed endpoints and thresholds but did not specify model covariates, so this is documented in Table S8. Cell-level ROC analyses in the single-cell cohorts (where shown) are descriptive only (Section 3.5). Because the single-cell outcome strata contain two non-survivors and three survivors, only ten label assignments exist and the smallest attainable two-sided p-value is 0.20 (0.095 for two versus five); every group comparison in Section 3.5 is therefore reported with the group sizes, the AUC and this attainable floor. In the GSE65682 survival models, 11 of the 114 deaths carry a survival time of zero (<code>time_to_event_28days = 0</code>) and are excluded because the Cox and log-rank models require a positive survival time; 468 patients and 103 events (365 survivors, 103 deaths) therefore contribute to the Cox and log-rank tests, while all 479 patients and 114 deaths contribute to the logistic, ROC, DeLong and IDI analyses.</p>
+
+<h3>2.9 Kill Gates (Independent Artifact Controls)</h3>
+<p>An independent artifact-control layer (a post-hoc, exploratory addendum; Section 2.1) was run on the GSE167363 monocytes to test whether the composite score reflects a technical axis (library size, feature complexity, mitochondrial/stress fraction, cell cycle, dissociation stress) rather than biology. Five gates were defined: <strong>GATE 1</strong> (artifact correlation), <strong>GATE 2</strong> (MS1 variance explained), <strong>GATE 3</strong> (cross-cohort replication), <strong>GATE 4</strong> (deconvolution-corrected bulk association), <strong>GATE 5</strong> (ambient-RNA admixture of the MS1-high state; Section 2.11). In the QC'd monocytes, the composite score showed near-zero correlation with nCount (r=0.095), nFeature (r=0.088) and mitochondrial fraction (r=−0.015); the worst correlation across all four scores and all three technical covariates was |r|=0.144, and the technical covariates explained ≤1.2% of score variance (≤0.5% for IIRS<sub>R</sub> itself). The T/NK negative control passed, and all five sepsis patients scored above both healthy controls (median IIRS<sub>R</sub> 0.24 vs −0.63). The immunoparalysis axis and the metabolic axis were only weakly coupled (r=0.148), so the composite is not a single redundant axis. <strong>All five gates are reported with their threshold-defined pass/fail verdicts in Supplementary Table S2: GATE 1 PASS, GATE 2 PASS, GATE 3 FAIL, GATE 4 PASS, GATE 5 PASS.</strong> The GATE 3 failure is the non-replication of the orthogonal-variance share across cohorts under the executed scoring methods (R² 0.229 vs 0.820; Section 3.4) and is the reason autonomy claims are qualified rather than asserted outright. A post-hoc sensitivity attributes most of that gap to the cross-cohort scoring-method difference and to the three S100 genes shared with MS1: under matched scoring the shares are R²=0.229 vs 0.306 (Section 3.4), so the gate verdict is retained as adjudicated but qualified. These gates are analytically independent of the pre-specified falsification matrix (the former test technical confounding, the latter tests mechanistic redundancy); they were specified after the protocol freeze and are labelled post-hoc addenda in the deviations table (Section 2.1).</p>
+
+<h3>2.10 Trajectory and Transient-State Analysis</h3>
+<p>Two trajectory analyses were run on the 14,841 QC-passing GSE167363 monocytes to test whether the IIRS represents a distinct regulatory state or a transient position along monocyte maturation. Both are post-hoc, exploratory analyses added after the protocol freeze; no protocol decision rule attaches to them (deviations table, Section 2.1).</p>
+<p><strong>(a) Pseudotime lineage inference.</strong> Monocytes were clustered (Seurat shared-nearest-neighbour graph, resolution 0.4) and a minimum-spanning-tree pseudotime was computed with slingshot<sup>13</sup> (default parameters) on the first 10 dimensions of the Harmony-corrected embedding, rooted in the most immature cluster (highest median FCN1/VCAN mean expression). Harmony was grouped by <strong>donor</strong> (batch=patient, 7 levels — not by library), so inter-donor variation is aligned while the 0 h/6 h library-preparation difference within patients is <em>not</em> corrected and remains a caveat (see limitations below). Per-patient Spearman correlations between pseudotime and each module score were computed; inference was performed at the patient level (n=7), never at the cell level. Branch structure was assessed by assigning IIRS-high cells to the seven inferred lineages.</p>
+<p><strong>(b) Fixed-map time-point comparison.</strong> A single t-SNE map was computed once from the Harmony embedding (fixed coordinates for all cells) and colored by the IIRS<sub>R</sub> score at each of the two sampling time points (0 h, 6 h). The fraction of IIRS-high monocytes was computed per patient per time point, and the shift of the IIRS-high centroid on the fixed map was expressed relative to the whole-population shift; as a sensitivity the same ratios were recomputed in the 10-dimensional Harmony space (a metric space), reported in Section 3.9.</p>
+<p>Cluster identity is itself strongly patient-driven (Section 3.12), so the pseudotime root and the lineage structure are cluster-level references; donor-grouped Harmony mitigates but does not remove this dependence. Limitations of these analyses are that individual cells cannot be tracked across time points (destructive sampling), that the 0 h and 6 h libraries were processed in separate batches (batch is therefore coupled to time point), and that CD34+ progenitors are essentially absent from PBMCs (0.1% of monocytes), preventing direct evaluation of an emergency-myelopoiesis origin.</p>
+
+<h3>2.11 Ambient-RNA decontamination, cluster occupancy and statistical floors</h3>
+<p><strong>Ambient RNA (GATE 5).</strong> Whole-blood single-cell preparations in sepsis are exposed to ambient RNA from lysed neutrophils, and the MS1 panel is built from exactly such granule transcripts, so decontamination was tested before any cross-study comparison. No empty-droplet library exists for GSE167363, so a per-library soup profile <em>A</em> was reconstructed by summing counts over barcodes with fewer than 100 detected genes (14–345 per library, or the lowest 2% of barcodes where fewer than ten such barcodes existed) and normalising to a composition. A per-cell contamination fraction was estimated as α = (panel counts in the cell) / (total counts × panel share of that library's soup) from a 19-gene panel of transcripts monocytes do not express (<em>CD3D, CD3E, CD2, CD79A, MS4A1, IGKC, IGHM, NKG7, GNLY, KLRD1, PPBP, PF4, HBB, HBA1, HBA2, ELANE, MPO, DEFA3, DEFA4</em>); the panel deliberately spans T, B, NK, platelet, erythroid and neutrophil-granule lineages so that α responds to neutrophil admixture and not only to erythrocyte content, and MS1 genes were excluded from it to avoid circularity. Counts were corrected as <em>c</em>′ = <em>c</em> − α·<em>N</em>·<em>A</em>, with α clipped to [0, 0.95]. For the proportionality test, each gene's share of the soup was regressed against its enrichment in the cluster of interest across all 9,675 genes detected in the object, and the studentised residuals of the MS1 genes were inspected.</p>
+<p><strong>Cluster occupancy.</strong> The cluster-structure object of Section 2.3(c) was used to ask whether high-scoring cells concentrate in one or a few clusters. Normalised cluster entropy of top-quartile cells was computed over the 20 clusters (0 = a single cluster, 1 = even spread across all 20) and compared with a permutation null of 500 relabellings that preserve cluster sizes; cluster–patient composition was computed for every cluster.</p>
+<p><strong>Panel containment.</strong> Because the 10-gene glycolysis panel is contained in any broader HIF-1/glycolysis construct, a 27-gene HIF-1/glycolysis module was assembled; the immunometabolic composite shares 10 of its 23 genes with it by construction. To separate biology from panel construction, disjoint versions were built (immunometabolic-only 13 genes, HIF-1/glycolysis-only 17 genes, intersection empty) and every correlation was computed on both the full and the disjoint panels. This is a sensitivity on the internal composition of the composite, distinct from the IIRS–MS1 comparison of Section 3.4.</p>
+<p><strong>Units, floors and depth control.</strong> All inference on this object is at the patient level (n = 7, or n = 5 for sepsis-only contrasts), with exact permutation p-values over all 5,040 (n = 7) or 120 (n = 5) relabellings; group comparisons use exact Wilcoxon tests reported with the group sizes, the AUC and the smallest attainable two-sided p-value for that design. Per-gene z-mean scores correlate with library depth, so three controls were applied: downsampling to 2,800 UMI per cell, residualisation on log counts and mitochondrial percentage within each library, and pooled residualisation across the dataset. Within-library residualisation is valid for cell-level comparisons but degenerate at the patient level, because residuals sum to zero in every library and each patient's cells span exactly two libraries; patient-level analyses therefore use the downsampled and pooled-residualised scores only. Scripts are <code>reanalysis/01</code>–<code>04</code>; outputs are in <code>results_v2/</code>–<code>results_v4/</code>.</p>
+
+<h3>2.12 Software and Reproducibility</h3>
+<p>All analyses were performed using R (v4.6.1) with Seurat v5.5.1 for single-cell processing<sup>19</sup>, UCell v2.16 for the IIRS<sub>R</sub> axis scores<sup>17</sup>, Seurat AddModuleScore and per-gene z-mean scoring for the frozen panels (Section 2.5), decoupleR v2.9.7 with CollecTRI for TF inference<sup>15,16</sup>, harmony v2.0.5 for integration<sup>20</sup>, slingshot v2.20 for pseudotime<sup>13</sup>, EPIC v1.1.7 for deconvolution<sup>18</sup>, mgcv v1.9.4 (GAM splines), car v3.1.5 (VIF), pROC v1.19.1 (ROC/DeLong), survival v3.8.6 (Cox/log-rank), singscore v1.32 for the rank-based bulk composite of the GATE 4 deconvolution analysis (Sections 2.9, 3.8), AUCell v1.34 as a non-primary scoring sensitivity of the validation pipeline (not used for any reported result), and ggplot2 v4.0.3 for graphics. All scripts, frozen gene panels, run logs, and the pre-registration protocol are available in the project repository.</p>
+
+<!-- RESULTS -->
+<div class="page-break"></div>
+<h2>3. Results</h2>
+
+<p><em>Note on scope.</em> All single-cell claims below are conditional on the ambient-RNA and cluster-occupancy control reported in Section 3.12, which closes the section so that the numbering of the pre-specified analyses is preserved.</p>
+
+<h3>3.1 Discovery Cohort Characteristics</h3>
+<p>The SCP548 discovery cohort comprised 58,557 monocytes distributed across 7 clinical conditions (Table 1). As expected, sepsis cohorts (Bac-SEP, ICU-SEP, Int-URO) showed the highest raw IIRS scores, while healthy controls exhibited the lowest.</p>
+
+<table>
+<tr><th>Cohort</th><th>n</th><th>IIRS<sub>raw</sub></th><th>IIRS<sub>resid</sub></th><th>MS1 Score</th><th>MHC-II Score</th></tr>
+<tr><td>Bac-SEP</td><td>3,038</td><td>0.037</td><td>0.050</td><td>−0.053</td><td>0.123</td></tr>
+<tr><td>Control</td><td>15,562</td><td>−0.133</td><td>−0.087</td><td>−0.131</td><td>0.059</td></tr>
+<tr><td>ICU-NoSEP</td><td>4,682</td><td>0.007</td><td>0.011</td><td>−0.011</td><td>0.002</td></tr>
+<tr><td>ICU-SEP</td><td>4,593</td><td>0.099</td><td>0.085</td><td>0.053</td><td>−0.099</td></tr>
+<tr><td>Int-URO</td><td>9,502</td><td>0.149</td><td>0.097</td><td>0.133</td><td>0.007</td></tr>
+<tr><td>Leuk-UTI</td><td>11,392</td><td>−0.036</td><td>−0.029</td><td>−0.041</td><td>0.146</td></tr>
+<tr><td>URO</td><td>9,788</td><td>0.048</td><td>0.017</td><td>0.123</td><td>−0.264</td></tr>
+</table>
+<p style="font-size:9pt; color:#666;"><strong>Table 1.</strong> Mean module scores per clinical cohort in the SCP548 discovery dataset (n=58,557 monocytes; n = cells per cohort, total = 58,557). Scores are per-gene z-standardized mean-expression composites (Section 2.5); they are not bounded and may be negative.</p>
+
+<h3>3.2 Monocyte Sub-state Distribution</h3>
+<p>Among the four monocyte sub-states defined by Reyes et al., IIRS<sub>raw</sub> was highest in MS1 cells (mean=0.198) and lowest in MS4 (mean=−0.153). Critically, after residual orthogonalization, MS1 cells retained a positive IIRS<sub>resid</sub> (mean=0.108), suggesting that the immunometabolic signal is not entirely explained by the MS1 phenotype.</p>
+
+<h3>3.3 Falsification Test 1: Orthogonality of IIRS<sub>resid</sub></h3>
+
+<div class="highlight-result">
+<strong>Key Finding — Orthogonality Achieved:</strong> In the SCP548 discovery cohort, the raw Spearman correlation between IIRS<sub>raw</sub> and MS1 was ρ=0.557, indicating substantial overlap. After residual modeling, the partial correlation dropped to ρ=0.233, <strong>passing the pre-specified threshold of |ρ|&lt;0.40</strong>. The model explained 22.9% of variance (R²=0.229), leaving 77.1% as orthogonal residual variance.
+</div>
+
+<div class="negative-result">
+<strong>Interpretation caveat (in-sample residualization).</strong> The near-orthogonality of IIRS<sub>resid</sub> to MS1 is partly <em>by construction</em>: an OLS residual is uncorrelated with its own predictors in the same sample used to fit the regression. The low post-residual correlation (ρ=0.233) is therefore not by itself independent evidence of an autonomous state; the informative, non-tautological quantity is the <strong>variance share</strong> — here R²=0.229, i.e. MS1+MHC-II explain less than a quarter of the raw composite. Genuine evidence of autonomy requires the residual to generalize to an independent cohort, which we test next. Consistent with this caveat, the residual ρ=0.233 is largely a linear-vs-spline artifact of the non-linear MS1 tail: the Spearman correlation of the GAM (spline) residual with MS1 is −0.009 (Section 3.10).
+</div>
+
+<div class="figure-container">
+<img src="figures/Figure_01.png" alt="IIRS vs MS1 Orthogonality">
+<div class="figure-caption"><strong>Figure 1.</strong> Orthogonality of IIRS<sub>resid</sub> against MS1 score in the SCP548 discovery cohort (per-gene z-mean scores, Section 2.5). Both panels show the same 58,557 cells with identical axes. Left: IIRS<sub>raw</sub> vs. MS1 showing moderate correlation (ρ=0.557). Right: IIRS<sub>resid</sub> vs. MS1 showing substantially reduced correlation (ρ=0.233); the dashed least-squares line is flat by construction (in-sample OLS residual, Section 1.1).</div>
+</div>
+
+<h3>3.4 Independent Validation of Orthogonality (GSE167363)</h3>
+
+<div class="highlight-result">
+<strong>Partially validated in an independent cohort:</strong> In the GSE167363 validation cohort, raw Spearman ρ(IIRS, MS1)=0.868 was reduced to residual ρ=−0.014 after orthogonalization, and the executed AddModuleScore model explained 82.0% of raw variance (R²=0.820; <code>falsification_decision_summary.csv</code>). A second archived run of the same model (<code>sensitivity_summary.csv</code>) gives R²=0.811 with raw ρ=0.869 and residual ρ=−0.010; the 0.009 difference changes no verdict (18.0% vs 18.9% of variance left unexplained), and both figures are reported so that the scoring dependence is not hidden behind a single third decimal.
+</div>
+
+<div class="negative-result">
+<strong>Interpretation caveat — the orthogonal variance share is scoring-dependent, not simply non-replicating.</strong> MS1+MHC-II explain only 22.9% of the raw composite in the discovery cohort (SCP548) but <strong>82.0%</strong> under the executed scoring in this validation cohort (GSE167363) — a 3.6-fold discrepancy for the same frozen panels. A post-hoc sensitivity (Section 3.10; <code>results/tables/sensitivity_summary.csv</code>) decomposes it:
+(i) under <em>matched scoring</em> (per-gene z-mean in both cohorts) the shares are R²=0.229 vs <strong>0.306</strong> — the variance-share structure <em>does</em> replicate when the scoring method is held constant, and the 0.820 figure arises from the AddModuleScore method used only in this cohort;
+(ii) removing the three S100 genes shared with MS1 (Section 2.5) lowers R² to 0.090 (discovery) and 0.269 (validation, executed scoring), so most of the coupling is shared-feature rather than pathway collinearity;
+(iii) transferring the discovery OLS coefficients out-of-sample leaves 70.2% orthogonal variance with ρ(OOS residual, MS1)=0.337 (&lt;0.40).
+Under every matched or disjoint reading the composite retains ≥69% orthogonal variance in both cohorts; only under the executed, cross-method reading does validation retain 18.0%. The residual ρ=−0.014 remains the expected in-sample artifact of residualization, not independent confirmation. GATE 3's pre-specified verdict (FAIL, Table S2) is retained as adjudicated but qualified accordingly; autonomy claims remain strongest in the discovery cohort, and the protocol-worded conditional rank correlation in validation is 0.394 (matched scoring) — below but close to the 0.40 threshold.
+<p><strong>Panel containment — a different pair of scores.</strong> The immunometabolic composite also contains its own metabolic limb: the 10-gene glycolysis panel is contained in the 27-gene HIF-1/glycolysis module, so the two share 10 of 23 genes by construction and their correlation measures panel construction as much as biology. On disjoint panels (13 vs 17 genes, no shared genes) the cell-level correlation falls from 0.756 to 0.374 and to 0.240 after depth control, and top-quartile Jaccard overlap falls from 0.414 to 0.194–0.222 against an independence expectation of 0.143. At the patient level the full-panel correlation is 0.893 (exact permutation p = 0.012, n = 7), falling to 0.071 after residualisation of the immunometabolic score on MHC-II and MS1 and to −0.036 with disjoint panels; among septic patients alone (n = 5) no comparison is positive outside the shared genes. The two constructs therefore cannot be separated in this dataset, and the reason is partly structural rather than statistical: statements about their distinctness require data in which the panels are measured independently. This analysis constrains the internal composition of the composite; it does not bear on the IIRS–MS1 correlation of 0.868 reported above, which is a different pair of scores.</p>
+</div>
+
+<div class="figure-container">
+<img src="figures/Figure_02.png" alt="IIRS vs MS1 Orthogonality - Validation">
+<div class="figure-caption"><strong>Figure 2.</strong> Orthogonality validation in the GSE167363 cohort (AddModuleScore scores; Section 2.5). After residual modeling, the Spearman correlation between IIRS<sub>resid</sub> and MS1 dropped from ρ=0.868 to ρ=−0.014, isolating orthogonal variance in-sample (Section 1.1); the variance-share caveat and matched-scoring sensitivity are given above.</div>
+</div>
+
+<h3>3.5 Falsification Test 2: Incremental Prognostic Value (Single-Cell Level)</h3>
+
+<div class="negative-result">
+<strong>No within-cohort prognostic test is possible (n=2 deaths).</strong> GSE167363 contains only five sepsis patients, of whom two died within 28 days. A regression model or ROC curve fit at this sample size cannot support patient-level inferential testing: with two deaths the paired DeLong comparison is not defined at the patient level. We therefore report only <strong>descriptive, patient-level</strong> quantities. Averaging module scores within each patient, the IIRS<sub>R</sub> score separates the two non-survivors from the three survivors with a descriptive AUC of <strong>0.667</strong> — identical to the MS1 score alone (0.667), i.e. <strong>no incremental discrimination</strong>. Inspection of the patient-level values shows why: the single highest IIRS<sub>R</sub> patient (0.73) is a <em>survivor</em>, above both non-survivors (0.46 and 0.24). Any cell-level statistic on this cohort would treat thousands of cells from the same 5–7 donors as independent, which is pseudoreplication; such values are not reported as evidence, with one documented exception. For completeness the pre-specified base/full logistic pair was also run across the 12,133 marker-gated monocytes with cells treated as independent: base AUC 0.549, full AUC 0.562, ΔAUC=+0.0124, DeLong p=3.0×10<sup>−5</sup> (<code>results/tables/preregistered_additional_tests_summary.csv</code>). That p-value is an artefact of pseudoreplication (the effective sample is five patients, for which the smallest attainable two-sided p is 0.20), and even taken at face value the increment falls below the pre-specified ΔAUC&gt;0.03 threshold; it is reported to document that the test was executed, not as evidence of incremental value. Prognostic assessment of the IIRS is therefore delegated entirely to the bulk cohort (Section 3.8). The 0.667 equivalence is a property of the UCell axis score rather than of the cohort: under per-gene z-mean scoring on the cluster-structure object (Sections 2.11, 3.12), MS1 separates the same five patients completely (+0.253 vs −0.039; AUC = 1.00), the residualised immunometabolic score runs in the opposite direction (AUC = 0.00) and the full-panel scores are uninformative (AUC = 0.50). Both readings agree that the residual axis adds no prognostic information; neither is inferential, because with five patients every comparison sits at the attainable floor of p = 0.20. The MS1 separation is therefore reported as a direction, not as a validated biomarker.
+</div>
+
+<div class="page-break"></div>
+<h3>3.6 Falsification Test 3: Transcription Factor Regulon Drivers</h3>
+
+<p>To determine whether the orthogonal IIRS<sub>resid</sub> is driven by CIITA-dependent or CIITA-independent transcription factors, we performed regulon analysis on 1,800 stratified-sampled GSE167363 monocytes (≤600 cells per outcome stratum; Section 2.7). The top 8 of 707 TFs most strongly correlated with IIRS<sub>resid</sub> activity were:</p>
+
+<table>
+<tr><th>Rank</th><th>TF</th><th>Spearman ρ</th><th>FDR</th><th>Biological Role</th></tr>
+<tr><td>1</td><td><strong>JUN</strong></td><td>0.377</td><td>3.07×10<sup>−59</sup></td><td>AP-1 complex, inflammatory signaling</td></tr>
+<tr><td>2</td><td><strong>BMAL1</strong> (<em>ARNTL</em>)</td><td>0.368</td><td>1.95×10<sup>−56</sup></td><td>Circadian clock, immunometabolism</td></tr>
+<tr><td>3</td><td><strong>EPAS1</strong> (HIF-2α)</td><td>0.356</td><td>1.09×10<sup>−52</sup></td><td>Hypoxia response, metabolic reprogramming</td></tr>
+<tr><td>4</td><td><strong>AR</strong></td><td>0.353</td><td>6.13×10<sup>−52</sup></td><td>Androgen receptor, immune modulation</td></tr>
+<tr><td>5</td><td><strong>EGR1</strong></td><td>0.353</td><td>6.13×10<sup>−52</sup></td><td>Early growth response, LPS-induced</td></tr>
+<tr><td>6</td><td><strong>PPARD</strong></td><td>0.345</td><td>2.55×10<sup>−49</sup></td><td>Fatty acid oxidation, metabolic switch</td></tr>
+<tr><td>7</td><td><strong>NFKB</strong></td><td>0.337</td><td>3.20×10<sup>−47</sup></td><td>NF-κB complex, inflammatory signaling</td></tr>
+<tr><td>8</td><td><strong>TEAD4</strong></td><td>0.331</td><td>1.60×10<sup>−45</sup></td><td>TEAD family, transcriptional regulation</td></tr>
+</table>
+<p style="font-size:9pt; color:#666;"><strong>Table 2.</strong> Top transcription factors correlated with IIRS<sub>resid</sub> activity (Spearman ρ across 1,800 stratified-sampled cells; BH-FDR across 707 TFs; GSE167363). All eight are CIITA-independent, supporting the hypothesis of an autonomous regulatory program. BMAL1 is the HGNC symbol ARNTL.</p>
+
+<p>Critically, none of the top drivers are CIITA or MHC-II-related transcription factors. Instead, the IIRS<sub>resid</sub> is dominated by (i) AP-1/stress-response factors (<em>JUN</em>, <em>EGR1</em>), (ii) metabolic master regulators (<em>EPAS1</em>/HIF-2α, <em>PPARD</em>), and (iii) circadian-immunometabolic regulators (<em>BMAL1/ARNTL</em>). This is consistent with a CIITA-independent transcriptional program. The protocol-named H<sub>4</sub> candidates behave concordantly: <em>HIF1A</em> ranks 14/707 (ρ=0.290) and <em>CEBPB</em> ranks 110/707 (ρ=0.175), whereas <em>RELB</em> is null (rank 422, ρ=−0.026, FDR=0.31); the H<sub>1</sub> comparator <em>CIITA</em> is negatively correlated (rank 634, ρ=−0.157) — an order of magnitude short of the H<sub>1</sub> threshold of −0.60. The strongest <em>negative</em> correlations (descriptively) are hypoxia-pathway repressors — <em>HIF3A</em> (ρ=−0.395), <em>HIPK2</em> (ρ=−0.322) and <em>VHL</em> (ρ=−0.300) — which are labelled on Figure S5. <em>Note (analysis-unit caveat):</em> these correlations were computed across cells from seven donors; the very small FDRs reflect the number of cells (1,800), not the number of independent patients. The regulon result is therefore reported as an effect-size ranking of TF drivers, not as patient-level inference.</p>
+
+<p><strong>Donor-level sensitivity (exploratory).</strong> Because the ranking above treats 1,800 cells from seven donors as independent, we repeated it at the donor level: TF activities were averaged within each donor (pseudobulk by mean) and correlated with donor-mean IIRS<sub>resid</sub> across the seven donors. No regulator survived Benjamini–Hochberg correction across the 738 regulators with ≥5 targets in the donor-level matrix (707 TFs passed the same filter in the cell-level ULM) (minimum FDR 0.698). The strongest donor-level associations were <em>PREB</em> (ρ=0.964, nominal p=0.0028), <em>DDIT3</em> and <em>STAT5B</em> (both ρ=0.929, p=0.0067). Of the cell-level top eight, only <em>EPAS1</em> reached nominal significance at donor level (ρ=0.857, p=0.024, FDR=0.75), followed by <em>EGR1</em> (0.714, p=0.088), <em>JUN</em> (0.643, p=0.139), <em>TEAD4</em> (0.607, p=0.167), <em>BMAL1</em> (0.571, p=0.20), <em>AR</em> (0.464, p=0.30) and <em>PPARD</em> (0.429, p=0.35); <em>NFKB</em> is a composite regulator and is not represented as a single gene-level entity in this analysis. Leave-one-donor-out re-ranking was unstable at the top of the list: depending on the donor removed, 10–70% of the full top ten was retained (mean 43%), with rank correlations of 0.68–0.99 against the full ranking and the largest changes after removing P25, P50 or S2. The <em>direction</em> of the seven Table 2 candidates was preserved in every leave-one-out fit, but their relative order was not. The cell-level ordering in Table 2 is therefore a hypothesis-generating ranking within this cohort, not a donor-level property (outputs: <code>results/tables/gse167363_donor_level_tf.csv</code>, <code>gse167363_lodo_stability.csv</code>).</p>
+
+<h3>3.7 Fatal vs. Surviving Monocyte TF Activity</h3>
+
+<p>We performed an exploratory differential TF-activity comparison between fatal and surviving sepsis cases. Because the discovery cohort (SCP548) carries no individual-level mortality annotation (Limitation i), this comparison can only be run on the single-cell cohort GSE167363, which contains <strong>two non-survivors (NSES, P50) and three survivors (P25, S2, S3)</strong>; the contrast pools all cells of the fatal stratum against all cells of the surviving stratum (outcome strata of Section 2.3; labels corrected post hoc, Table S8). At that sample size a patient-level differential test is undefined; the values below are <strong>cell-level, hypothesis-generating effect sizes</strong> and are reported descriptively, with no inferential interpretation. Notably, at the patient level the two non-survivors do <em>not</em> rank above survivors on the IIRS composite (Table S5), so these cell-level TF differences should not be read as prognostic:</p>
+
+<div class="page-break"></div>
+<h3>3.8 External Bulk Validation: GSE65682</h3>
+
+<div class="negative-result">
+<strong>Falsification Result — Bulk Validation Failed, and not by scalar composition confounding:</strong> In the GSE65682 whole-blood cohort (n=479, 114 deaths), IIRS<sub>resid</sub> showed no incremental prognostic value. ΔAUC=+0.0002 (DeLong p=0.812). Cox HR=0.959 (p=0.907). Log-rank test p=0.899. Whole-blood nulls are routinely confounded by cell composition (neutrophilia/lymphopenia), so we additionally ran a post-hoc deconvolution adjustment (labelled post-hoc in the deviations table, Section 2.1): an EPIC (v1.1.7) reference built from single-cell-derived cell-type profiles was used to estimate monocyte fraction in each bulk sample (bulk RMA log2 intensities back-transformed to the linear scale required by EPIC's NNLS), and the IIRS–mortality association was re-tested in the 479 outcome-annotated patients with <em>univariable</em> logistic regressions — glm(mortality ~ IIRS) before and glm(mortality ~ IIRS + monocyte fraction) after adjustment — where IIRS is the per-sample rank-based (singscore) bulk composite. These GATE 4 models are deliberately univariable and use a different score scale from the age/sex/MS1/MHC-II-adjusted models of Table 3 (which use z-mean IIRS<sub>resid</sub>); that is why their point estimates (β=3.67 → 2.78) are on a different scale and of opposite sign to the adjusted Cox HR=0.959 — neither model is significant, so the sign is not interpretable. Monocyte composition alone was the strongest mortality correlate (β=−2.04, consistent with the known prognostic value of neutrophilia/lymphopenia), but adjusting for it did <strong>not</strong> reveal a hidden IIRS signal: the already non-significant IIRS association (β=3.67, p=0.32) attenuated to β=2.78 (p=0.46), a 24% loss — below the 50% confounding threshold <span class="nowrap">(<code>results/tables/gate4_results.csv</code>:</span> <code>beta_iirs_unadj</code> = 3.666, <code>p_iirs_unadj</code> = 0.32, <code>beta_iirs_adj</code> = 2.783, <code>p_iirs_adj</code> = 0.46, <code>loss_after_deconv</code> = 0.241; <code>beta_monocyte</code> = −2.036). Nested-CV discrimination was near chance for IIRS (AUC 0.55) and only marginally higher for the single-gene HLA-DR baseline (AUC 0.58). These results reject H<sub>4</sub> and are consistent with H<sub>2</sub>: the adjustment rules out <em>scalar monocyte-abundance (proportion) confounding</em>, but a scalar covariate cannot separate monocyte-intrinsic transcripts from granulocyte co-expression of shared myeloid genes — transcript-level dilution by granulocytes remains a separate explanation that a scalar covariate cannot test — its necessary condition has since been quantified in an independent whole-blood single-cell atlas, where 91.3% of the panel's composition-weighted signal was neutrophil-derived (Section 3.11; Sections 4.4–4.5).
+</div>
+
+<p>Baseline residualization statistics for the bulk cohort (N=802 arrays): raw ρ(IIRS<sub>raw</sub>, MS1) = 0.786, in-sample residual ρ(IIRS<sub>resid</sub>, MS1) = 0.036, R²(MHC-II + MS1) = 0.653 — i.e., 34.7% orthogonal variance retained in whole blood; refitting both steps within the 479-patient risk set gives R²=0.616 (38.4% retained; Section 3.10, <code>results/tables/refit479_sensitivity.csv</code>). These are the same re-derived scores that produce every point estimate in Table 3 (per-gene z-mean from the deposited series matrix; 21 of the 23 IIRS genes are represented on the U219 array; <code>results/tables/gse65682_table6_point_estimates.csv</code>).</p>
+
+<table>
+<tr><th>Metric</th><th>Value</th><th>Pre-Specified Threshold</th><th>Passed?</th></tr>
+<tr><td>N patients</td><td>479</td><td>—</td><td>—</td></tr>
+<tr><td>28-day mortality</td><td>23.8% (114/479)</td><td>—</td><td>—</td></tr>
+<tr><td>Base model AUC</td><td>0.639 (95% CI 0.591–0.703)</td><td>—</td><td>—</td></tr>
+<tr><td>Full model AUC</td><td>0.639 (95% CI 0.597–0.706)</td><td>—</td><td>—</td></tr>
+<tr><td>ΔAUC</td><td>+0.0002 (95% CI −0.0034 to +0.0196)</td><td>&gt; 0.03</td><td style="color:red;"><strong>NO</strong></td></tr>
+<tr><td>DeLong p</td><td>0.812</td><td>&lt; 0.05</td><td style="color:red;"><strong>NO</strong></td></tr>
+<tr><td>IDI</td><td>+0.00004 (95% CI −0.00007 to +0.0121)</td><td>&gt; 0.02</td><td style="color:red;"><strong>NO</strong></td></tr>
+<tr><td>Cox HR (IIRS<sub>resid</sub>)</td><td>0.959 (95% CI 0.447–2.026)</td><td>p &lt; 0.05</td><td style="color:red;"><strong>NO</strong></td></tr>
+<tr><td>Log-rank p</td><td>0.899</td><td>&lt; 0.05</td><td style="color:red;"><strong>NO</strong></td></tr>
+<tr><td>Brier score, full vs base (out-of-bag)</td><td>0.180 vs 0.179 (Δ +0.0012; 95% CI −0.0004 to +0.0064)</td><td>—</td><td>—</td></tr>
+<tr><td>Calibration slope (out-of-bag)</td><td>0.71 (95% CI 0.11–1.72)</td><td>1.0</td><td>—</td></tr>
+<tr><td>Calibration intercept (out-of-bag)</td><td>0.00 (95% CI −0.49 to +0.48)</td><td>0.0</td><td>—</td></tr>
+</table>
+<p style="font-size:9pt; color:#666;"><strong>Table 3.</strong> External validation results in the GSE65682 bulk cohort. All pre-specified prognostic thresholds failed, supporting H<sub>2</sub>. Point estimates and intervals come from one and the same fit: per-gene z-mean scores were re-derived from the deposited series matrix, the base and full models were fitted once for the point estimates, and both models were refitted in each of 2,000 patient-level bootstrap resamples for the intervals (percentile method). The calibration slope has no informative in-sample counterpart — fitted on a model's own predictions it is 1 by construction — so the calibration rows are the <em>means over the 2,000 out-of-bag evaluations</em>, with percentile intervals taken over those same evaluations. The Brier score does have an in-sample value, but that value is optimistic, so it is reported on the same out-of-bag basis, as the mean over the 2,000 held-out evaluations. The IDI p-value is a paired bootstrap test: z = IDI / SD(IDI over the 2,000 resamples), two-sided, hence the change from the previously reported in-sample IDI test (n = 479 patients, 114 deaths; 468 patients and 103 events contribute to the Cox model).</p>
+
+<p><strong>Uncertainty and calibration.</strong> A patient-level bootstrap (2,000 resamples, models refitted in each) confirms that the null is bounded rather than merely non-significant. The ΔAUC interval (−0.0034 to +0.0196) excludes any increment at the pre-specified 0.03 threshold, and the IDI interval (−0.00007 to +0.0121) lies below the 0.02 threshold even at its upper bound. The IDI p-value is taken from the same resamples, as a paired bootstrap test (z = IDI / SD of the 2,000 bootstrap IDIs, two-sided): with SD = 0.0033 it gives p = 0.99, so the interval and the test agree that the increment is indistinguishable from zero. The Cox hazard ratio for IIRS<sub>resid</sub> is 0.959 with a 95% interval of 0.447–2.026, so the data are compatible with either a halving or a doubling of the hazard; the correct reading is absence of evidence for incremental prognostic value, not evidence of a protective effect. Brier score is essentially unchanged by adding the residual axis: both values are means over the 2,000 out-of-bag evaluations, not in-sample fits (0.180 full vs 0.179 base; Δ +0.0012, 95% CI −0.0004 to +0.0064), i.e. the composite does not improve the accuracy of predicted absolute risk. Calibration of the full model was assessed on out-of-bag predictions and is summarised the same way, as the means of the 2,000 out-of-bag fits: calibration-in-the-large was adequate (intercept 0.00, 95% CI −0.49 to +0.48) while the calibration slope was 0.71 (95% CI 0.11–1.72), indicating that the five-predictor model is somewhat over-dispersed out of sample — a familiar optimism effect at 114 events. The slope does not affect the incremental comparison above, because base and full predictions are evaluated on the same resamples; it does mean that absolute risks from either model should not be transported to other cohorts without recalibration.</p>
+
+<div class="figure-container">
+<img src="figures/Figure_06.png" alt="GSE65682 ROC">
+<div class="figure-caption"><strong>Figure 3.</strong> Discrimination and calibration of the GSE65682 bulk models, drawn from the same fit as Table 3. <strong>(A)</strong> ROC curves for 28-day mortality: the base model (blue, AUC 0.639) and the full model with IIRS<sub>resid</sub> (red, AUC 0.639) are essentially indistinguishable (ΔAUC=+0.0002, DeLong p=0.812). <strong>(B)</strong> Calibration of the full model across deciles of out-of-bag predicted risk (<code>results/tables/gse65682_calibration_deciles_oob.csv</code>): each patient's predicted 28-day mortality is averaged over the bootstrap resamples in which that patient was held out, deciles are formed on these averaged out-of-bag predictions, and observed versus mean predicted mortality is plotted with 95% normal-approximation (Wald) binomial intervals and point size scaled to the square root of the number of patients per decile; the dashed line joins the deciles and the grey diagonal is perfect calibration. Both axes are restricted to the range of the plotted out-of-bag predictions and their intervals rather than the full 0–1 scale, because averaging over held-out resamples compresses predicted risk towards the cohort mean. Panel B and the calibration rows of Table 3 therefore rest on the same out-of-sample basis, so the axis shows the same over-dispersion that the slope summarises; the slope (0.71) and intercept (0.00) in Table 3 are means of the 2,000 per-resample out-of-bag fits and need not coincide exactly with a line through these ten grouped points.</div>
+</div>
+
+<div class="page-break"></div>
+<h3>3.9 Trajectory and Transient-State Analysis</h3>
+
+<p>To test whether the IIRS is a distinct regulatory state or a transient position along monocyte maturation, we ran two independent trajectory analyses on the 14,841 QC-passing GSE167363 monocytes (Section 2.10). Both analyses are post-hoc, exploratory additions made after the protocol freeze (deviations table, Section 2.1) and carry no protocol decision rule.</p>
+
+<div class="highlight-result">
+<strong>Key Finding — the trajectory data are consistent with a transient state rather than a terminal lineage (exploratory).</strong> Pseudotime rooted in the most immature monocyte cluster runs <em>opposite</em> to the immunometabolic program: MS1 (median per-patient Spearman ρ=−0.39) and IIRS<sub>R</sub> (ρ=−0.197) both decrease toward the pseudotime tip in all seven patients. The trajectory recapitulates classical-to-non-classical maturation. IIRS-high cells are spread across all seven inferred lineages and peak in the middle pseudotime quartiles (7.1% → 20.1% → 20.5% → 16.5%), the signature of a state that cells enter and exit rather than a terminally committed one.
+</div>
+
+<p>Driver-TF dynamics argue against a terminal differentiation program: <em>JUN</em>, <em>EGR1</em>, <em>EPAS1</em> and <em>HIF1A</em> are not induced at the terminal decile of pseudotime (terminal-decile / preceding-decile mean-expression ratios 0.80, 0.41, 0.52 and 0.76 respectively, all below 1).</p>
+
+<div class="negative-result">
+<strong>Within-patient time-course confirms transience.</strong> On a single fixed t-SNE map, the IIRS-high monocyte fraction fell between 0 h and 6 h in <em>all five</em> paired patients (median change −15.2 percentage points; per-patient changes −6.1 to −15.7 points) while the MS1 median was essentially unchanged (+0.006). Patient ranking by IIRS-high occupancy was preserved across time points (Spearman ρ=1.0). The IIRS-high centroid shifted 1.1–3.2× more than the whole-population centroid, so the 6-hour state does not occupy the same map region as the 0-hour state. Recomputing the same ratio in the 10-dimensional Harmony space (a metric space, avoiding t-SNE's non-metric distortions) gave the same direction with smaller magnitude: 1.07–1.42× per patient (NSES 1.42, S2 1.28, S3 1.11, P25 1.08, P50 1.07; <code>results/tables/harmony_centroid_ratios.csv</code>).
+<p>The magnitude of the decline is reproduced by an independent scoring of the same libraries on the cluster-structure object (Section 3.12): the immunometabolic-high fraction falls in all five patients by a median of 0.146 (per-patient −0.062 to −0.155), matching the −0.152 reported for this cohort elsewhere. That agreement should not be read as a clean measure of state exit, because baseline fractions differ 5.4-fold across patients (0.118–0.643) while the absolute decline is nearly constant, and baseline predicts the size of the decline (Spearman ρ = −0.70; p = 0.236, n = 5) — the signature of regression to the mean operating alongside any real effect.</p>
+</div>
+
+<div class="page-break"></div>
+<h3>3.10 Pre-Specified Methodological Diagnostics: VIF, GAM, IDI, and Permutation Tests</h3>
+
+<p>To eliminate the remaining protocol deviations and fulfill all pre-specified decision criteria in Table S8 and Protocol Section 4, we executed the four protocol-specified methodological checks across discovery, single-cell validation, and external bulk cohorts (Table S7):</p>
+
+<div class="highlight-result">
+<strong>Key Finding — All Pre-Specified Diagnostic Gates Satisfied:</strong>
+<ol style="margin-bottom:0; padding-left:1.2em;">
+  <li><strong>Multicollinearity (VIF &lt; 2.5):</strong> All variance inflation factors remained well below the pre-specified 2.5 threshold. In the discovery residual model (SCP548), VIF for MHC-II and MS1 was 1.11. In the external bulk cohort (GSE65682), the full 28-day mortality logistic regression yielded a maximum VIF of 1.67 (IIRS<sub>resid</sub> VIF = 1.03, MS1 = 1.66, MHC-II = 1.67, age = 1.02, sex = 1.00), demonstrating complete absence of collinearity.</li>
+  <li><strong>GAM Non-Linearity Check:</strong> Modeling residualization using cubic regression splines (<code>gam(IIRS<sub>raw</sub> ~ s(MHC-II) + s(MS1))</code>) revealed that linear residualization is highly robust: in discovery, linear and spline residuals correlated at r = 0.9116 (the spline residual retains 83.1% of the linear residual's variance; equivalently, 16.9% of the linear residual variance reflects non-linear structure removed by the spline); in external bulk validation, they correlated at r = 0.9843 (96.9% retained). In the single-cell validation cohort, however, the same check under the matched per-gene z-mean scoring gives a spline model with R²=0.583 against a linear R²=0.306, and the two residual vectors correlate at r = 0.7753 (60.1% shared variance): in that cohort about 40% of the linear-residual variance is non-linear structure that the spline removes. Linear residualisation is therefore robust in discovery and bulk but only partly so in GSE167363 under matched scoring, which is also the cohort where the executed AddModuleScore share (R²=0.820) and the matched share (0.306) diverge.</li>
+  <li><strong>Integrated Discrimination Improvement (IDI):</strong> In the GSE65682 bulk cohort, the full model with IIRS<sub>resid</sub> yielded an IDI of +0.00004 (+0.004%, bootstrap SE = 0.0033, p = 0.99; <code>results/tables/gse65682_bootstrap_ci.csv</code>), failing the pre-specified threshold of IDI &gt; 0.02 and p &lt; 0.05. This result is entirely concordant with the DeLong ΔAUC failure (+0.0002, p = 0.812) and provides further mathematical confirmation for <strong>H<sub>2</sub> (Clinically Inert Epiphenomenon)</strong>.</li>
+  <li><strong>Permutation Test (1,000 Random 23-Gene Sets):</strong> Compared against a null distribution of 1,000 random 23-gene sets sampled from 7,239 expressed monocyte genes (GSE167363; 2,500-cell subsample, set.seed(42); per-gene z-mean scoring; background = genes detected in &gt;5% of cells, excluding the frozen panel genes; model IIRS ~ MHC-II + MS1; null mean R² = 0.0125, 95% CI: 0.0002–0.0473), the frozen IIRS panel showed an observed R² of 0.2958 with the monocyte program (empirical p<sub>perm</sub> &lt; 0.001, passing the p &lt; 0.01 threshold). This establishes that the IIRS module is biologically coupled to monocyte reprogramming and is not a technical aggregation artifact. In the post-hoc <strong>disjoint-20-gene variant</strong> (S100A8/A9/A12 removed — the three genes shared with MS1) the observed R² fell to 0.147 but remained far above the same null (p<sub>perm</sub> = 0.001), so the panel's coupling to the monocyte program is not attributable to gene-identity overlap with MS1 alone. A further post-hoc sensitivity refitted the per-gene z-standardization and the residual model strictly within the <strong>n=479</strong> outcome-annotated patients (instead of all 802 arrays) and left every conclusion unchanged: R²=0.616 vs 0.653 (38.4% vs 34.7% orthogonal variance retained), max residual-model VIF 1.65 vs 2.02, ΔAUC=+0.00002 (DeLong p=0.92), Cox HR=0.980 (p=0.96), IDI=+0.000004 (<code>results/tables/refit479_sensitivity.csv</code>).</li>
+</ol>
+</div>
+
+<!-- SECTION 3.11 -->
+<h3>3.11 External Whole-Blood Test of the Dilution Explanation (GSE216009)</h3>
+
+<p>The one explanation Section 3.8 could not test with a scalar covariate — <em>transcript-level dilution</em> by granulocytes — was tested post hoc in an independent whole-blood single-cell atlas: the GSE216009 sepsis response atlas<sup>21</sup> (BD Rhapsody; 272,993 annotated leukocytes from acute-sepsis, convalescent, post-cardiac-surgery and healthy individuals, with SRS1/non-SRS1 endotype labels; <code>ms_preview/analysis_gse216009/</code>, outputs in <code>ms_preview/analysis_gse216009/results/</code>). The frozen 23-gene panel was applied unchanged with the manuscript's per-gene z-mean scoring rule, evaluated within annotated cell types.</p>
+
+<p><strong>Finding 1 — the whole-blood panel signal is neutrophil-derived.</strong> Composition-weighted, <strong>91.3% of the panel's whole-blood signal derived from neutrophils and only 5.6% from monocytes</strong> (Figure 4A), reflecting both the neutrophil dominance of whole blood (230,793/272,993 annotated cells; 84.5%) and higher per-cell panel expression in neutrophils: 21 of 23 genes had a neutrophil-to-monocyte mean-expression ratio above 0.5 (the two monocyte-biased exceptions were PFKP and HAVCR2), and 15 of 23 genes were expressed in at least 10% of both compartments (<code>ms_preview/analysis_gse216009/results/pseudo_bulk_contribution.csv</code>, <code>gene_neutrophil_vs_monocyte.csv</code>).</p>
+
+<p><strong>Finding 2 — the shared MS1/IL1R2 signal localizes to immature neutrophils.</strong> <em>IL1R2</em>, an MS1 panel gene, was highest in <em>IL1R2+</em> immature neutrophils (85.8% of cells positive) and cycling neutrophil progenitors (86.9%) versus 18.7% of monocytes (Figure 4B); neutrophils expressed on average 4.99 of the 12 MS1 genes per cell versus 3.47 in monocytes (99.97% versus 98.68% of cells expressing at least one). At the patient level (n=16 SRS1 versus n=10 non-SRS1 acute-sepsis samples), the monocyte-restricted panel score was higher in the poor-outcome endotype (median 0.180 versus 0.066; Wilcoxon p=0.047, nominal), alongside replication of the atlas's own neutrophilia result (neutrophil fraction 0.918 versus 0.890, p=0.004).</p>
+
+<div class="figure-container">
+<img src="figures/Figure_10.png" alt="GSE216009 panel contribution and IL1R2 expression by cell type">
+<div class="figure-caption"><strong>Figure 4.</strong> Cell-type-resolved audit of the frozen 23-gene panel in the independent whole-blood atlas GSE216009<sup>21</sup> (272,993 annotated leukocytes; Section 3.11). (A) Composition-weighted contribution of each annotated cell type to the whole-blood panel signal: neutrophils account for 91.3% and monocytes for 5.6%; the largest contributors are S100A8-9-high and mature neutrophils. (B) <em>IL1R2</em> positivity by cell type: highest in cycling neutrophil progenitors (86.9%) and <em>IL1R2+</em> immature neutrophils (85.8%) versus 20.7% of classical and 4.7% of non-classical monocytes (pooled monocytes 18.7%). Colors: neutrophils (blue), monocytes (orange), other (grey); <code>ms_preview/analysis_gse216009/02_make_figure.R</code>.</div>
+</div>
+
+<p><strong>Scope.</strong> These results establish the necessary condition for dilution — that, in whole blood, the frozen panel is quantitatively dominated by granulocyte transcripts — and locate the shared MS1/IL1R2 signal in immature neutrophils. They do <em>not</em> demonstrate that dilution caused the GSE65682 null specifically (different cohort, platform and era); the SRS comparison is an endotype contrast rather than a mortality test (nominal p, no multiplicity correction); and the composition-weighted share conflates cell abundance with per-cell expression by construction, which is the point — bulk measures the product. The analysis is post-hoc and external (deviations table, Section 2.1).
+
+</p>
+
+<!-- DISCUSSION -->
+<div class="page-break"></div>
+<h3>3.12 Ambient RNA and cluster occupancy: transcriptionally real, not a discrete population</h3>
+
+<div class="highlight-result">
+<strong>GATE 5 PASS — the MS1-high state is not a lysis artefact.</strong> Estimated contamination was low (median α 0.003, IQR 0.000–0.029) and lower in the most MS1-high cluster than elsewhere (median 0.0012 vs 0.0026), soup abundance did not predict cluster enrichment across 9,675 genes (R² = 0.000), and subtracting the soup left the discriminating markers unchanged (MMP8 1.25 → 1.25, LCN2 2.52 → 2.53, CD177 2.59 → 2.59, ALPL 1.82 → 1.83, S100A12 5.12 → 5.13; Table S3).
+</div>
+
+<p>The background of these libraries is erythroid and mitochondrial, not granulocytic: the reconstructed soup was dominated by haemoglobin and mitochondrial transcripts (HBB 35.0%, HBA2 11.1%, MT-CO3 6.1%, HBA1 5.5%, MT genes approximately 31% in total), with S100A8 at 1.13% and rank 13 of 33,538 genes. Depletion of immunometabolic signal inside the MS1-high cluster became sharper rather than weaker after correction (fraction of its cells in the lowest IIRS quartile 2.3% before and 0.9% after decontamination, against 25% expected under no depletion), and α correlated with the MS1 score at ρ = −0.040. We therefore read the MS1-high, HLA-DR-low, CD14-low state as a genuine transcriptional state of monocytes in septic blood rather than a residue of neutrophil lysis. The same test constrains the interpretation in the other direction: because cluster identity in these data is overwhelmingly patient identity (11 of 20 clusters are ≥95% composed of one patient; the cluster in question is 80% one patient, n = 216), the state is well established as a <em>transcriptional</em> entity and only weakly as a <em>population</em> entity, and no cluster-level disease comparison is made anywhere in this manuscript.</p>
+
+<p>If the immunometabolic program were a discrete subset, its high-scoring cells would concentrate in one or a few clusters. They do not. Normalised cluster entropy of the top-quartile cells was 0.730 for the residualised immunometabolic score and 0.757 for the HIF-1/glycolysis score, against a permutation null of 0.849 (95% interval 0.840–0.858; z = −25.7 and −20.0, and −23.1 / −13.1 with non-overlapping gene panels). Only 2 of 20 clusters were majority-high for the immunometabolic score (4 of 20 for HIF-1/glycolysis), and the most enriched cluster contained 101 cells from a single patient. High-scoring cells are therefore genuinely concentrated, but distributed as a graded, cluster-spanning occupancy rather than as a separate population — the behaviour expected of a transient activation state superimposed on existing monocyte heterogeneity.</p>
+
+<p><strong>Why the technical-control verdicts are scoring-specific.</strong> GATE 1 (Section 2.9) found near-zero correlations between the rank-based and AddModuleScore metrics and library depth (|r| ≤ 0.144). On the cluster-structure object, per-gene z-mean scores treat an undetected gene as zero and correlate with detected genes at Spearman ρ 0.34–0.52. Both statements are correct for their own metric, but they are not interchangeable: every patient-level analysis on that object is therefore run on downsampled cells (2,800 UMI; 11,031 of 12,171 cells retained, median 1,091 genes) and on pooled residualisation, and within-library residualisation — valid at the cell level — is not used at the patient level, where it is degenerate. We report this rather than letting GATE 1 be read as covering all scoring methods.</p>
+
+<div class="page-break"></div>
+<h2>4. Discussion</h2>
+
+<h3>4.1 Summary of Findings</h3>
+<p>We asked whether an autonomous immunometabolic regulatory state exists in sepsis monocytes, and the locked protocol returns a qualified answer rather than a verdict. Five findings carry the result:</p>
+
+<ol>
+<li><strong>Orthogonality replicates unevenly.</strong> The discovery cohort keeps substantial orthogonal variance (77.1%; R²=0.229), but the same frozen formula leaves 18.0% in the validation cohort (R²=0.820). An in-sample residual is uncorrelated with its predictors by construction, so the low residual correlations (ρ=0.233 and −0.014) are not independent evidence of anything. A post-hoc sensitivity puts most of the gap down to the cross-cohort scoring difference (AddModuleScore against per-gene z-mean) and to the three S100 genes that IIRS and MS1 share: matched scoring gives R²=0.229 vs 0.306, and with the shared genes removed both cohorts keep ≥73% orthogonal variance (Section 3.4). That attribution is post hoc and the pre-specified execution failed GATE 3, so we qualify the autonomy claim and rest it on the discovery cohort.</li>
+
+<li><strong>The candidate drivers are CIITA-independent.</strong> <em>JUN</em>, <em>EGR1</em>, <em>EPAS1</em>/HIF-2α, <em>PPARD</em> and <em>BMAL1</em> sit in stress-response, metabolic and circadian pathways, and none of them runs through CIITA. That rules out H<sub>1</sub>.</li>
+
+<li><strong>Single-cell prognosis could not be tested.</strong> Only two patients in GSE167363 died. At the patient level the UCell axis score gives IIRS<sub>R</sub> and MS1 the same descriptive AUC of 0.667; under per-gene z-mean scoring MS1 alone reaches 1.00 while the residual axis reaches 0.00 (Section 3.5). We make no inferential prognostic claim at single-cell resolution.</li>
+
+<li><strong>The signal is lost at bulk resolution.</strong> IIRS<sub>resid</sub> does not carry over to whole-blood bulk transcriptomics (GSE65682: ΔAUC=+0.0002, p=0.812). Composition confounding of the scalar kind is not the reason: after EPIC deconvolution the association kept 76% of an effect that was never significant (Section 3.8). Transcript-level dilution by granulocytes is a different explanation, one a scalar covariate cannot test, and its necessary condition now holds in an external cohort, where 91.3% of the panel's composition-weighted whole-blood signal comes from neutrophils (Section 3.11). This is the falsification result the study was built to deliver.</li>
+
+<li><strong>The diagnostics support the null instead of rescuing the signal.</strong> All four protocol-specified checks were run (Section 3.10, Table S7). There was no collinearity (max VIF=1.67 against a 2.5 threshold), linear residualisation survived splines in discovery and bulk (OLS versus GAM residuals r=0.91 and r=0.98) though only partly in the single-cell validation under matched scoring (r=0.78), and the frozen 23-gene panel behaved nothing like 1,000 random gene sets (R²=0.296 against a null of 0.0125, p<sub>perm</sub>&lt;0.001). The incremental-benefit criterion nonetheless <strong>failed</strong> (IDI=+0.00004, p=0.99 against IDI&gt;0.02). The module is statistically real and adds no discrimination at bulk level, which is what H<sub>2</sub> describes.</li>
+</ol>
+
+<h3>4.2 Hypothesis Adjudication</h3>
+
+<p>The decision matrix points to <strong>H<sub>2</sub> (clinically inert epiphenomenon)</strong>, with caveats that Table 4 records beside each rule. Rule, observation and verdict for all five hypotheses:</p>
+
+<table>
+<tr><th>Hypothesis</th><th>Pre-specified rule</th><th>Observed</th><th>Verdict</th></tr>
+<tr><td><strong>H<sub>0</sub></strong></td><td>|partial ρ| ≥ 0.40 <em>and</em> ΔAUC ≤ 0.03</td><td>Partial ρ = 0.233 (discovery) and −0.014 (validation) — both below 0.40; bulk ΔAUC = +0.0002. Caveat: the variance share collapses across cohorts (R² 0.229 → 0.820; §3.4), so H<sub>0</sub>'s spirit is approached in validation even though its rule is not met.</td><td style="color:red;"><strong>Not supported</strong></td></tr>
+<tr><td><strong>H<sub>1</sub></strong></td><td>ρ(IIRS, CIITA) &lt; −0.60</td><td>Patient-level median ρ(IIRS, CIITA) = −0.137 and cell-level ρ = −0.157 (GSE167363; §1.1 footnote vii); top eight regulon drivers are all CIITA-independent (Table 2)</td><td style="color:red;"><strong>Not supported</strong></td></tr>
+<tr><td><strong>H<sub>2</sub></strong></td><td>|partial ρ| &lt; 0.40 <em>and</em> prognostic p &gt; 0.05</td><td>Partial ρ = 0.233 / −0.014 (both &lt; 0.40); DeLong p = 0.812, Cox p = 0.907, log-rank p = 0.899; ΔAUC = +0.0002 and unchanged after deconvolution adjustment (24% loss &lt; 50%; §3.8)</td><td style="color:green;"><strong>Supported — joint verdict</strong></td></tr>
+<tr><td><strong>H<sub>3</sub></strong></td><td>|partial ρ| ≥ 0.40 <em>and</em> prognostic p &lt; 0.05</td><td>Partial ρ = 0.233 (below 0.40) <em>and</em> p = 0.812 (above 0.05) — both limbs fail in the discovery cohort; the raw composite is nonetheless highly MS1-collinear in validation (R² 0.820)</td><td style="color:red;"><strong>Not supported</strong></td></tr>
+<tr><td><strong>H<sub>4</sub></strong></td><td>|partial ρ| &lt; 0.40, ΔAUC &gt; 0.03, p &lt; 0.05 in validation, <em>and</em> CIITA-independent regulon drivers (§1.1)</td><td>Orthogonality limb met in discovery only (caveat §3.3); prognostic limbs fail (ΔAUC = +0.0002, p = 0.812); regulon limb met (CIITA-independent drivers, Table 2)</td><td style="color:red;"><strong>Rejected</strong></td></tr>
+</table>
+<p style="font-size:9pt; color:#666;"><strong>Table 4.</strong> Rule → observed → verdict adjudication of the five hypotheses against the pre-specified decision matrix (Section 1.1; protocol v1.0 §1).</p>
+
+<div class="negative-result">
+<strong>Do the rules overlap?</strong> They are not pairwise exclusive: H<sub>1</sub> could in principle be satisfied together with H<sub>2</sub> or H<sub>4</sub>, and H<sub>0</sub> and H<sub>3</sub> share the |ρ| ≥ 0.40 limb. In these data <strong>exactly one rule is satisfied, H<sub>2</sub>'s</strong>, so no tie-breaking precedence decides the verdict. Had more than one been satisfied we would have reported the co-satisfaction rather than forcing a single label.
+</div>
+
+<h3>4.3 Biological Interpretation</h3>
+
+<p><em>JUN</em>, <em>EGR1</em> and <em>EPAS1</em> at the top of the ranking is biologically plausible. AP-1 signalling through <em>JUN</em> is a central mediator of monocyte inflammatory reprogramming and turns up in both trained immunity and tolerance studies.<sup>7</sup> <em>EGR1</em> is induced within minutes of LPS exposure and drives the early transcriptional response to bacterial infection.<sup>8</sup> <em>EPAS1</em>/HIF-2α works alongside HIF-1α to sustain glycolytic flux under prolonged hypoxia,<sup>9</sup> which is what the Warburg-like shift in immunoparalytic monocytes would need.</p>
+
+<p>That <em>BMAL1</em> and <em>PPARD</em> also rank highly is the part we find most interesting. Circadian disruption is a recognised feature of critical illness,<sup>10</sup> and metabolic flexibility, the capacity to move between glycolysis and fatty acid oxidation, is impaired in sepsis monocytes.<sup>11</sup> A clock gene and a lipid-sensing nuclear receptor appearing in the same ranking suggests a monocyte that has lost that flexibility through several dysregulated pathways at once. The image is of a transcriptionally locked state rather than a single broken switch; Section 4.7 revises it once the time-course data are in view.</p>
+
+<h3>4.4 Why Does the Signal Fail in Bulk Validation?</h3>
+
+<p>IIRS<sub>resid</sub> adds nothing to prognosis in GSE65682. We do not read that as a biological failure. It looks more like a resolution mismatch, and four mechanisms could produce it:</p>
+
+<ol>
+<li><strong>Dilution by other cell types.</strong> Whole-blood transcriptomes are dominated by granulocytes and lymphocytes, whose signal can bury a monocyte-specific signature. This is <em>transcript-level</em> dilution, not the sample-level proportion confounding that the scalar EPIC adjustment of GATE 4 tests, and no scalar covariate can remove it (Section 3.8). The necessary condition is now measured externally: in GSE216009 whole blood, 91.3% of the composition-weighted panel signal comes from neutrophils and 5.6% from monocytes (Section 3.11).</li>
+<li><strong>Heterogeneity within the monocyte compartment.</strong> The programme may be confined to a subset such as MS1-high cells, which is a small share of circulating monocytes.</li>
+<li><strong>Platform differences.</strong> Moving from single-cell RNA-seq to a bulk microarray brings probe bias, normalisation effects and unequal gene representation.</li>
+<li><strong>Cohort differences.</strong> MARS may differ from the discovery cohort in sepsis aetiology, treatment protocol or sampling time.</li>
+</ol>
+
+<h3>4.5 Implications for Sepsis Endotyping</h3>
+
+<p>The lesson for sepsis endotyping is uncomfortable but hard to avoid: <strong>a biologically real signal that composition dilutes needs cell-type resolution to be seen at all</strong>. IIRS is a genuine single-cell programme, and its prognostic value disappears as soon as that resolution is given up. Three routes follow for clinical translation:</p>
+
+<ul>
+<li>Flow-cytometry surrogates for IIRS, for instance HLA-DR combined with a metabolic marker such as HK2 or LDHA</li>
+<li>Cell-type deconvolution or targeted single-cell profiling applied to bulk data rather than bulk scores alone</li>
+<li>Prospective single-cell profiling of sepsis patients at ICU admission, when the state appears most occupied</li>
+</ul>
+
+<h3>4.6 Strengths and Limitations</h3>
+
+<p><strong>Strengths.</strong> To our knowledge this is the first pre-specified (locked-protocol) falsification study in single-cell sepsis transcriptomics, and the frozen panels remove circular gene selection by construction. Evidence is graded across discovery, single-cell validation and bulk validation. We report the negative bulk result in full rather than burying it. The artifact-control layer goes past technical covariates to ambient-RNA admixture (GATE 5) and to panel construction itself: because any HIF-1/glycolysis construct necessarily overlaps the immunometabolic composite, every correlation appears twice, once on the full panels and once on disjoint panels with no shared genes.</p>
+
+<p><strong>Limitations.</strong> (i) SCP548 has no individual-level mortality annotation, so no within-cohort prognostic test was possible. (ii) GSE65682 is a microarray cohort, with the platform biases that implies. (iii) SOFA scores were unavailable in these datasets, so the IIRS<sub>raw</sub> ~ MHCII + MS1 + SOFA model was fitted without the SOFA term. (iv) Regulon inference relies on predicted TF-target edges (CollecTRI), some of which will be false positives, and its p-values are cell-level rather than patient-level. (v) GSE167363 contributed only two non-survivors, which is why every single-cell outcome comparison there is descriptive. (vi) The orthogonal-variance share does not replicate under the executed scoring (R²=0.229 in discovery against 0.820 in validation, 0.811 in an archived run), so the autonomy claim rests on the discovery cohort; Section 3.4 attributes the gap post hoc to scoring-method mismatch and the shared S100 genes. (vii) Three alarmin genes (S100A8, S100A9, S100A12) sit in both the MS1 predictor panel (3/12 genes) and the ALARM sub-panel of IIRS<sub>raw</sub> (3/23 genes), coupling predictor and outcome; the disjoint 20-gene sensitivity quantifies how much that matters (Section 3.4). (viii) The 0 h and 6 h libraries were prepared in separate batches, so batch and time point cannot be separated (Section 2.10), and the fixed-map and 10-D Harmony comparisons remain exploratory for that reason. (ix) Cluster identity here is largely patient identity: 11 of the 20 clusters obtained without integration are ≥95% one patient, and the cluster with the strongest immunometabolic depletion is 80% one patient (n = 216 cells; Section 3.12). The state is solid as a transcriptional entity and only weak as a population entity; we make no cluster-level disease comparison, and the pseudotime root of Section 3.9 is a cluster-level reference. Donor-grouped Harmony reduces this dependence without removing it (Section 2.10). (x) The 0–6 h decline is entangled with regression to the mean: baseline occupancy varies 5.4-fold across the five patients while the absolute decline stays nearly constant, and baseline correlates inversely with decline (ρ = −0.70; Section 3.9b). We therefore do not treat the decrease as a clean measure of state decay.</p>
+
+<p><strong>Donor-level limitation (post hoc, SCP548).</strong> The orthogonal-variance share is a cell-level quantity and does not re-establish itself between donors. Averaged to 65 donor means (29 septic) and refitted with the same per-gene z-mean scores, IIRS ~ MHC-II + MS1 gives R²=0.727 in-sample and a leave-one-donor-out R²=0.697: the ≥20% orthogonal floor still holds, but 0.697 exceeds the 95th percentile (0.607) of 1,000 random 23-gene sets matched to share the same three MS1 genes (p=0.005), so between donors the composite is more MS1-like than matched random panels. Removing the three shared S100 genes lowers the LODO R² to 0.449 (p=0.136 against its own null), although part of that fall is mechanical because the panels also shrink (23→20 and 12→9 genes); each value is therefore read against its own null, not against the other. Donor means are almost noise-free (split-half r=0.999), so this is an aggregation effect, not measurement error. The ≥69% orthogonal variance of Section 3.4 consequently holds at cell level only; between donors, MHC-II and MS1 account for most of the composite (outputs: <code>results/tables/scp548_donor_level_reanalysis.csv</code>, <code>scp548_donor_level_lodo_folds.csv</code>).</p>
+
+<h3>4.7 The IIRS as a Transient Immunometabolic State</h3>
+
+<p>The trajectory analyses of Section 3.9 change how we read the mechanism, and three observations point the same way. <strong>First</strong>, IIRS is not where a differentiation trajectory ends. Pseudotime rooted in the most immature monocyte cluster runs against the immunometabolic programme: MS1 (ρ=−0.39) and IIRS<sub>R</sub> (ρ=−0.197) both fall toward the pseudotime tip in all seven patients, along an axis that largely reproduces classical-to-non-classical maturation. <strong>Second</strong>, IIRS-high cells are not confined to a terminal branch. They spread across all seven inferred lineages and peak in the middle pseudotime quartiles, which is what a state looks like when cells enter and leave it. <strong>Third</strong>, the candidate drivers (<em>JUN</em>, <em>EGR1</em>, <em>EPAS1</em>) are not induced at the terminal decile, hard to reconcile with a terminal differentiation programme and easy to reconcile with a reversible response. A permutation test on cluster occupancy, which assumes no trajectory at all, agrees: top-quartile cells are more concentrated than random assignment predicts, but far less than a discrete subset would require (normalised entropy 0.730 for the residualised score and 0.757 for HIF-1/glycolysis against a null of 0.849; z = −25.7 and −20.0; Section 3.12).</p>
+
+<p>The fixed-map time-course (Section 3.9b) adds a within-patient observation at population level. The IIRS-high fraction fell between 0 h and 6 h in <em>all five</em> paired patients (median change −15.2 percentage points) while the MS1 median barely moved (+0.006). Losing IIRS occupancy without losing MS1 fits the weak axis coupling seen in the kill gates (Section 2.9) and argues that the IIRS axis is not an MS1 readout. Patients kept their relative order across time points (Spearman ρ=1.0), which suggests a stable patient-level set point carried by a rapidly turning-over cell population. The IIRS-high centroid on the fixed map moved 1.1–3.2-fold more than the whole-population centroid (1.07–1.42× in the 10-D Harmony metric; Section 3.9), so the 6 h state is not sitting where the 0 h state sat. Because the two time points were prepared in separate batches (Limitation viii), we still cannot separate biological exit from batch effect, and these comparisons stay exploratory.</p>
+
+<p>On this evidence the IIRS is best described as a <strong>transient immunometabolic state</strong> that circulating monocytes enter and exit over hours, not a stably committed sub-lineage. That fits the H<sub>2</sub> verdict and supplies a mechanism for it: a state can be genuine and orthogonal (Section 3.3) and still clinically inert at bulk level (Section 3.8) if its occupancy is short-lived and set by the patient rather than by the disease. It also softens the transcriptionally locked framing of Section 4.3, since our data favour reversible occupancy. What it does not support is a simple emergency-myelopoiesis maturation chain in this cohort; CD34+ progenitors are absent from the PBMC compartment, so that hypothesis stays untested here.</p>
+
+<!-- CONCLUSIONS -->
+<h2>5. Conclusions</h2>
+
+<p>IIRS is a reproducible transcriptional signature in human sepsis monocytes and stays partly orthogonal to MS1 once scoring is matched across cohorts (the variance share depends on the scoring rule; Section 3.4). Its highest-ranked cell-level regulon correlates, <em>JUN</em>, <em>EGR1</em>, <em>EPAS1</em>, <em>PPARD</em> and <em>BMAL1</em>, are CIITA-independent, but they remain candidates rather than demonstrated drivers: the ranking is correlational, comes from 1,800 cells of a seven-donor cohort, and Section 3.6 reports the donor-level re-analysis. The composite carries no prognostic information in the single-cell cohort, where only two patients died, or in the bulk validation cohort. Under the pre-specified framework the signal is H<sub>2</sub> as specified: no detectable incremental prognostic value at bulk transcriptomic resolution. We stop short of the stronger reading that the state is biologically inert. The bulk null constrains what the composite can do clinically, not what the biology is. Translation of IIRS-based endotyping will need single-cell or cell-type-resolved diagnostics. The trajectory analyses fit a transient state that monocytes enter and exit over hours rather than a committed sub-lineage, but they are post-hoc and exploratory, confounded by library batch and by regression to the mean (Sections 2.10, 3.9, Limitation viii), and they set expectations for a fixed bulk or cross-sectional biomarker without demonstrating a state transition.</p>
+
+<!-- ACKNOWLEDGEMENTS -->
+<div class="page-break"></div>
+<h2>Acknowledgements</h2>
+
+<p>[To be completed before submission: funding sources, institutional or infrastructural support, and any individuals who contributed but do not meet authorship criteria.]</p>
+
+<h2>Author contributions</h2>
+
+<p>[To be completed before submission: CRediT author contributions for each author, to be confirmed by all authors.]</p>
+
+<!-- DATA AND CODE AVAILABILITY -->
+<div class="page-break"></div>
+<h2>Data availability</h2>
+
+<p><strong>Data.</strong> Every dataset we analysed is public and we generated no new data. The single-cell discovery cohort is SCP548 (Broad Institute Single Cell Portal, <a href="https://singlecell.broadinstitute.org/single_cell/study/SCP548/an-immune-cell-signature-of-bacterial-sepsis-patient-pbmcs">https://singlecell.broadinstitute.org/single_cell/study/SCP548/an-immune-cell-signature-of-bacterial-sepsis-patient-pbmcs</a>; [4]), the single-cell validation cohort is GSE167363 (<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE167363">https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE167363</a>) [12], and the external bulk cohort is GSE65682 (Dutch MARS consortium; <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE65682">https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE65682</a>). The independent whole-blood atlas behind the dilution, cell-type and ambient-RNA analyses is GSE216009 (BD Rhapsody; <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE216009">https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE216009</a>) [21]. Sections 2.2-2.4 and 3.11 give accessions, retained samples and the scoring rule used in each cohort. Summary tables behind every reported statistic are distributed as CSV files with the analysis code (<code>tables/</code>; <code>gse216009/results/</code>).</p>
+
+<p><strong>Code.</strong> Analysis code is available at <code>[repository URL or DOI, to be inserted at acceptance]</code>. It covers library-level quality control and clustering, the frozen-panel scoring rules (UCell and per-gene z-mean), residual modelling, regulon inference, bulk validation, the trajectory and transient-state analyses, and the GSE216009 panel, dilution and ambient-RNA scripts that produce Figure 4 and the results of Sections 3.11 and 3.12, together with the frozen gene panels used throughout. Software versions and packages are listed in Section 2.12.</p>
+
+<p><strong>Pre-registration.</strong> The locked analysis protocol (v1.0, 12 October 2026) defining the pre-specified tests and thresholds is registered on the Open Science Framework (<a href="https://osf.io/ezkga/">https://osf.io/ezkga/</a>; DOI 10.17605/OSF.IO/EZKGA). The registration was created on 29 December 2026 and is retrospective (Section 2.1); protocol v1.0 is the archived version and is also deposited with the code. Every analysis added after the protocol freeze is identified in the deviations table (Table S8).</p>
+
+<!-- ADDITIONAL INFORMATION -->
+<div class="page-break"></div>
+<h2>Additional Information</h2>
+
+<p><strong>Competing interests.</strong> [To be completed before submission: the authors' declaration of competing interests, to be confirmed by all authors.]</p>
+
+<p><strong>Funding.</strong> [To be completed before submission: funding body and grant number, or the statement that the research received no specific grant from any funding agency in the public, commercial or not-for-profit sectors.]</p>
+
+<p><strong>Supplementary information.</strong> Supplementary Figures S1&ndash;S9 and Supplementary Tables S1&ndash;S8 are provided with this paper (Supplementary Materials, after the References).</p>
+
+<!-- REFERENCES -->
+<div class="page-break"></div>
+<h2>References</h2>
+<ol class="ref-list">
+<li>Singer, M. et al. The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3). <em>JAMA</em> <strong>315</strong>, 801–810 (2016).</li>
+<li>Hotchkiss, R. S., Monneret, G. & Payen, D. Sepsis-induced immunosuppression: from cellular dysfunctions to immunotherapy. <em>Nat. Rev. Immunol.</em> <strong>13</strong>, 862–874 (2013).</li>
+<li>Monneret, G. et al. Persisting low monocyte human leukocyte antigen-DR expression predicts mortality in septic shock. <em>Intensive Care Med.</em> <strong>32</strong>, 1175–1183 (2006).</li>
+<li>Reyes, M. et al. An immune-cell signature of bacterial sepsis. <em>Nat. Med.</em> <strong>26</strong>, 333–340 (2020).</li>
+<li>Cheng, S.-C. et al. Broad defects in the energy metabolism of leukocytes underlie immunoparalysis in sepsis. <em>Nat. Immunol.</em> <strong>17</strong>, 406–413 (2016).</li>
+<li>Arts, R. J. W., Gresnigt, M. S., Joosten, L. A. B. & Netea, M. G. Cellular metabolism of myeloid cells in sepsis. <em>J. Leukoc. Biol.</em> <strong>101</strong>, 151–164 (2017).</li>
+<li>Netea, M. G. et al. Trained immunity: a program of innate immune memory in health and disease. <em>Science</em> <strong>352</strong>, aaf1098 (2016).</li>
+<li>Guha, M. & Mackman, N. The phosphatidylinositol 3-kinase-Akt pathway limits lipopolysaccharide activation of signaling pathways and expression of inflammatory mediators in human monocytic cells. <em>J. Biol. Chem.</em> <strong>277</strong>, 32124–32132 (2002).</li>
+<li>Talks, K. L. et al. The expression and distribution of the hypoxia-inducible factors HIF-1alpha and HIF-2alpha in normal human tissues, cancers, and tumor-associated macrophages. <em>Am. J. Pathol.</em> <strong>157</strong>, 411–421 (2000).</li>
+<li>Haspel, J. A. et al. Perfect timing: circadian rhythms, sleep, and immunity — an NIH workshop summary. <em>JCI Insight</em> <strong>5</strong>, e131487 (2020).</li>
+<li>O’Neill, L. A. J., Kishton, R. J. & Rathmell, J. A guide to immunometabolism for immunologists. <em>Nat. Rev. Immunol.</em> <strong>16</strong>, 553–565 (2016).</li>
+<li>Qiu, X. et al. Dynamic changes in human single-cell transcriptional signatures during fatal sepsis. <em>J. Leukoc. Biol.</em> <strong>110</strong>, 1253–1268 (2021).</li>
+<li>Street, K. et al. Slingshot: cell lineage and pseudotime inference for single-cell transcriptomics. <em>BMC Genomics</em> <strong>19</strong>, 477 (2018).</li>
+<li>Scicluna, B. P. et al. Classification of patients with sepsis according to blood genomic endotype: a prospective cohort study. <em>Lancet Respir. Med.</em> <strong>5</strong>, 816–826 (2017).</li>
+<li>Badia-i-Mompel, P. et al. decoupleR: ensemble of computational methods to infer biological activities from omics data. <em>Bioinform. Adv.</em> <strong>2</strong>, vbac016 (2022).</li>
+<li>Müller-Dott, S. et al. Expanding the coverage of regulons from high-confidence prior knowledge for accurate estimation of transcription factor activities. <em>Nucleic Acids Res.</em> <strong>51</strong>, 10934–10949 (2023).</li>
+<li>Andreatta, M. & Carmona, S. J. UCell: robust and scalable single-cell gene signature scoring. <em>Comput. Struct. Biotechnol. J.</em> <strong>19</strong>, 3796–3798 (2021).</li>
+<li>Racle, J., de Jonge, K., Baumgaertner, P., Speiser, D. E. & Gfeller, D. Simultaneous enumeration of cancer and immune cell types from bulk tumor gene expression data. <em>eLife</em> <strong>6</strong>, e26476 (2017).</li>
+<li>Hao, Y. et al. Dictionary learning for integrative, multimodal and scalable single-cell analysis. <em>Nat. Biotechnol.</em> <strong>42</strong>, 293–304 (2024).</li>
+<li>Korsunsky, I. et al. Fast, sensitive and accurate integration of single-cell data with Harmony. <em>Nat. Methods</em> <strong>16</strong>, 1289–1296 (2019).</li>
+<li>Kwok, A. J. et al. Neutrophils and emergency granulopoiesis drive immune suppression and an extreme response endotype during sepsis. <em>Nat. Immunol.</em> <strong>24</strong>, 767–779 (2023).</li>
+</ol>
+
+<!-- SUPPLEMENTARY -->
+<div class="page-break"></div>
+<h2>Supplementary Materials</h2>
+
+<h3>Supplementary Figure S1: Cohort and State Distributions</h3>
+<div class="figure-container">
+<img src="figures/Figure_S1.png" alt="Cohort Distributions">
+<div class="figure-caption"><strong>Figure S1.</strong> Distribution of module scores across clinical cohorts and monocyte sub-states in the SCP548 discovery dataset.</div>
+</div>
+
+<h3 class="supp">Supplementary Figure S2: Module Scores by Condition</h3>
+<div class="figure-container">
+<img src="figures/Figure_S2.png" alt="Module Scores by Condition">
+<div class="figure-caption"><strong>Figure S2.</strong> Box plots of the two residual-model outputs — IIRS<sub>resid</sub> (left) and the MHC-II score (right) — across clinical conditions in the GSE167363 validation cohort.</div>
+</div>
+
+<h3 class="supp">Supplementary Figure S3: GSE65682 Endotype Scores</h3>
+<div class="figure-container">
+<img src="figures/Figure_S3.png" alt="GSE65682 Scores by Endotype">
+<div class="figure-caption"><strong>Figure S3.</strong> Distribution of IIRS<sub>resid</sub> across the four MARS sepsis endotypes (Mars1–Mars4) in the GSE65682 bulk validation cohort. Single-variable box plot; Mars1 carries the highest 28-day mortality.</div>
+</div>
+
+<h3 class="supp">Supplementary Figure S4: Patient-Level IIRS Axis Scores by Outcome</h3>
+<div class="figure-container">
+<img src="figures/Figure_03.png" alt="Patient-level IIRS_R by 28-day outcome">
+<div class="figure-caption"><strong>Figure S4.</strong> Patient-level IIRS<sub>R</sub> scores (mean per patient) by 28-day outcome in GSE167363, ordered by score. The highest-scoring patient (P25, 0.73) is a survivor; the two non-survivors rank second (0.46) and third (0.24); both healthy controls score lowest. Descriptive only — with five sepsis patients and two deaths no inferential statistic is defined (Table S5).</div>
+</div>
+
+<h3 class="supp">Supplementary Figure S5: Transcription Factor Regulon Volcano Plot</h3>
+<div class="figure-container">
+<img src="figures/Figure_04.png" alt="TF Correlation Volcano Plot">
+<div class="figure-caption"><strong>Figure S5.</strong> Volcano plot of transcription factor activity correlations with IIRS<sub>resid</sub> in GSE167363 (n=1,800 stratified-sampled cells). The x-axis shows Spearman ρ and the y-axis shows −log<sub>10</sub>(BH-FDR). The top-eight drivers (Table 2), the five most negative TFs, and the protocol-named candidates (<em>HIF1A</em>, <em>CEBPB</em>, <em>RELB</em>, <em>CIITA</em>, <em>STAT3</em>, <em>ATF3</em>) are labeled.</div>
+</div>
+
+<h3 class="supp">Supplementary Figure S6: Regulon Activity by Outcome Stratum</h3>
+<div class="figure-container">
+<img src="figures/Figure_05.png" width="85%" alt="Top TFs by Outcome">
+<div class="figure-caption"><strong>Figure S6.</strong> Regulon activity (ULM) of the top-eight empirical IIRS driver transcription factors (Table 2: <em>JUN</em>, <em>BMAL1</em>, <em>EPAS1</em>, <em>AR</em>, <em>EGR1</em>, <em>PPARD</em>, <em>NFKB</em>, <em>TEAD4</em>) across the three outcome strata of GSE167363 (Control: HC1–HC2; Surviving: P25–S2–S3; Fatal: NSES–P50; Section 2.3). Boxes show cell-level distributions (≤600 cells sampled per stratum, the same stratified subsample used for the ULM activities; Section 2.7), for description only: with two deaths and three survivors, no patient-level inference is drawn (Section 3.7). Protocol-named H<sub>4</sub> candidates (<em>CEBPB</em>, <em>HIF1A</em>, <em>RELB</em>) and H<sub>1</sub> comparator <em>CIITA</em> are not shown here (Table S8).</div>
+</div>
+
+<h3 class="supp">Supplementary Figure S7: Kaplan&ndash;Meier Curves for IIRS<sub>resid</sub></h3>
+<div class="figure-container">
+<img src="figures/Figure_07.png" alt="Kaplan-Meier Survival">
+<div class="figure-caption"><strong>Figure S7.</strong> Kaplan–Meier survival curves stratified by <strong>median</strong> IIRS<sub>resid</sub> (high vs low; two groups) in the GSE65682 cohort. No significant difference between groups (log-rank p=0.899). The hazard ratio printed in the panel is the univariable high-versus-low group estimate; the covariate-adjusted HR for IIRS<sub>resid</sub> is given in Table 3.</div>
+</div>
+
+<h3 class="supp">Supplementary Figure S8: Trajectory and Transient-State Analysis</h3>
+<div class="figure-container">
+<img src="figures/Figure_08.png" alt="Trajectory and Transient State">
+<div class="figure-caption"><strong>Figure S8.</strong> Trajectory analysis of the IIRS. <strong>A:</strong> Harmony-corrected embedding colored by slingshot pseudotime, rooted in the most immature (FCN1/VCAN-high) cluster. <strong>B:</strong> IIRS-high fraction by pseudotime quartile, peaking in the middle quartiles. <strong>C:</strong> Mean expression of the candidate driver TFs (<em>JUN</em>, <em>EGR1</em>, <em>EPAS1</em>, <em>HIF1A</em>) across pseudotime deciles; none activate at the terminal decile.</div>
+</div>
+
+<h3 class="supp">Supplementary Figure S9: Within-Patient Time-Course on a Fixed Map</h3>
+<div class="figure-container">
+<img src="figures/Figure_09.png" alt="Transient IIRS over time">
+<div class="figure-caption"><strong>Figure S9.</strong> Within-patient time-course of the IIRS on a fixed map. <strong>A:</strong> IIRS-high fraction at 0 h and 6 h for each of the five paired sepsis patients; occupancy falls in all five. <strong>B:</strong> The same fixed t-SNE map colored by IIRS<sub>R</sub> at each time point. Patient-level (n=5) descriptive analysis; no cell-level inference is drawn.</div>
+</div>
+
+<h3 class="supp">Supplementary Table S1: Complete TF Rankings (Top 20)</h3>
+<table>
+<tr><th>Rank</th><th>TF</th><th>Spearman ρ</th><th>FDR</th></tr>
+<tr><td>1</td><td>JUN</td><td>0.377</td><td>3.07×10<sup>−59</sup></td></tr>
+<tr><td>2</td><td>BMAL1</td><td>0.368</td><td>1.95×10<sup>−56</sup></td></tr>
+<tr><td>3</td><td>EPAS1</td><td>0.356</td><td>1.09×10<sup>−52</sup></td></tr>
+<tr><td>4</td><td>AR</td><td>0.353</td><td>6.13×10<sup>−52</sup></td></tr>
+<tr><td>5</td><td>EGR1</td><td>0.353</td><td>6.13×10<sup>−52</sup></td></tr>
+<tr><td>6</td><td>PPARD</td><td>0.345</td><td>2.55×10<sup>−49</sup></td></tr>
+<tr><td>7</td><td>NFKB</td><td>0.337</td><td>3.20×10<sup>−47</sup></td></tr>
+<tr><td>8</td><td>TEAD4</td><td>0.331</td><td>1.60×10<sup>−45</sup></td></tr>
+<tr><td>9</td><td>ATF4</td><td>0.307</td><td>6.84×10<sup>−39</sup></td></tr>
+<tr><td>10</td><td>RUNX2</td><td>0.307</td><td>6.84×10<sup>−39</sup></td></tr>
+<tr><td>11</td><td>CLOCK</td><td>0.303</td><td>9.94×10<sup>−38</sup></td></tr>
+<tr><td>12</td><td>RARB</td><td>0.300</td><td>4.94×10<sup>−37</sup></td></tr>
+<tr><td>13</td><td>FLI1</td><td>0.297</td><td>2.10×10<sup>−36</sup></td></tr>
+<tr><td>14</td><td>HIF1A</td><td>0.290</td><td>1.74×10<sup>−34</sup></td></tr>
+<tr><td>15</td><td>DMTF1</td><td>0.285</td><td>1.99×10<sup>−33</sup></td></tr>
+<tr><td>16</td><td>NFE2L2</td><td>0.282</td><td>9.29×10<sup>−33</sup></td></tr>
+<tr><td>17</td><td>HSF1</td><td>0.282</td><td>1.04×10<sup>−32</sup></td></tr>
+<tr><td>18</td><td>AP1</td><td>0.281</td><td>1.68×10<sup>−32</sup></td></tr>
+<tr><td>19</td><td>MTA1</td><td>0.279</td><td>5.56×10<sup>−32</sup></td></tr>
+<tr><td>20</td><td>CREB1</td><td>0.272</td><td>2.30×10<sup>−30</sup></td></tr>
+</table>
+
+<div class="keep">
+<h3 class="supp">Supplementary Table S2: Kill-Gate Verdicts</h3>
+<table>
+<tr><th>Gate</th><th>Pre-specified criterion (threshold)</th><th>Observed</th><th>Verdict</th></tr>
+<tr><td><strong>GATE 1</strong> — technical artifact</td><td>Any |r(score, nCount/nFeature/mito)| &gt; 0.80, or T/NK negative control fails → project stops</td><td>Max |r| = 0.144 (S_Imm–nCount); IIRS<sub>R</sub>: nCount 0.095, nFeature 0.088, mito −0.015; technical variance R² ≤ 0.012 (IIRS<sub>R</sub> 0.005); T/NK control TRUE</td><td style="color:green;"><strong>PASS</strong></td></tr>
+<tr><td><strong>GATE 2</strong> — MS1 reduction</td><td>R²(IIRS<sub>R</sub> ~ MS1) ≥ 0.80 → framework reduces to “MS1 substructure”; or |r(S_Imm, S_Meta)| ≥ 0.60 / PC1 loading ≥ 0.95 → single axis</td><td>R² = 0.353; r(S_Imm, S_Meta) = 0.148; PC1 loadings 0.57–0.59 (all &lt; 0.95)</td><td style="color:green;"><strong>PASS</strong></td></tr>
+<tr><td><strong>GATE 3</strong> — cross-cohort replication</td><td>A second single-cell cohort must reproduce the orthogonal-variance structure; otherwise autonomy claims are pilot-only</td><td>Same frozen formula: R² = 0.229 (SCP548) vs <strong>0.820</strong> (GSE167363; 0.811 in the archived sensitivity run) — a 3.6-fold discrepancy (§3.4). Score-level behaviour replicates; the variance-share structure does not. Self-contained sensitivities (§3.4): matched per-gene z-mean scoring R² = 0.229 vs 0.306 (replicates); disjoint 20-gene panel (S100A8/A9/A12 removed) R² = 0.090 vs 0.269</td><td style="color:red;"><strong>FAIL</strong></td></tr>
+<tr><td><strong>GATE 4</strong> — composition-corrected bulk association</td><td>&gt; 50% loss of the IIRS–mortality association after deconvolution adjustment → collapsed</td><td>24.1% loss (β 3.67 → 2.78, p 0.32 → 0.46; <code>results/tables/gate4_results.csv</code>), EPIC reference used; association already non-significant before adjustment (§3.8)</td><td style="color:green;"><strong>PASS</strong></td></tr>
+<tr><td><strong>GATE 5</strong> — ambient RNA</td><td>MS1-high cells must not carry higher estimated contamination than the rest of the dataset, and a gene's abundance in the reconstructed soup must not predict its enrichment in that cluster</td><td>α median 0.0012 (MS1-high cluster) vs 0.0026 (all other cells); ρ(α, MS1) = −0.040; proportionality R² = 0.000 across 9,675 genes; soup dominated by erythroid/mitochondrial signal (HBB 35.0%, MT ≈31%), S100A8 1.13% (rank 13/33,538)</td><td style="color:green;"><strong>PASS</strong></td></tr>
+</table>
+<p style="font-size:9pt; color:#666;"><strong>Table S2.</strong> The five kill gates with their thresholds and explicit pass/fail verdicts (Section 2.9). <em>Note on GATE 2:</em> the pre-specified gate metric is the reduction of the <em>intersection score</em> IIRS<sub>R</sub> on MS1 alone (0.353 &lt; 0.80 → pass). The 82% figure sometimes cited against this gate is a different, broader quantity — the <em>raw composite</em> regressed on MS1 <em>and</em> MHC-II in the validation cohort (R² = 0.820, §3.4) — under which the reduction criterion would indeed be exceeded; on that broader reading GATE 2 would fail, and GATE 3 (which fails outright) already forces the same conclusion. We therefore report both quantities, and the stricter of the two governs the manuscript's claims: autonomy is restricted to the discovery cohort (§3.4, Limitation vi). Overall verdicts: <strong>GATE 1 PASS, GATE 2 PASS (pre-specified metric), GATE 3 FAIL, GATE 4 PASS, GATE 5 PASS</strong>. GATE 1's technical correlations were computed on the rank-based and AddModuleScore metrics; per-gene z-mean scores on the unintegrated object correlate with detected genes at ρ 0.34–0.52 (Section 3.12), which is why patient-level analyses on that object use the three depth controls of Section 2.11.</p>
+</div>
+
+<h3 class="supp" id="table-s3">Supplementary Table S3: Ambient-RNA decontamination of the MS1-high cluster</h3>
+<table>
+<tr><th>Quantity</th><th>Before subtraction</th><th>After subtraction</th></tr>
+<tr><td>Estimated contamination α, cluster (median)</td><td>0.0012</td><td>0.0012</td></tr>
+<tr><td>Estimated contamination α, all other cells (median)</td><td>0.0026</td><td>0.0026</td></tr>
+<tr><td>MMP8</td><td>1.25</td><td>1.25</td></tr>
+<tr><td>LCN2</td><td>2.52</td><td>2.53</td></tr>
+<tr><td>CD177</td><td>2.59</td><td>2.59</td></tr>
+<tr><td>ALPL</td><td>1.82</td><td>1.83</td></tr>
+<tr><td>S100A12</td><td>5.12</td><td>5.13</td></tr>
+<tr><td>Fraction of cluster in lowest IIRS quartile</td><td>2.3%</td><td>0.9%</td></tr>
+<tr><td>MS1 score, cluster vs all other cells</td><td>3.15 vs −0.06</td><td>3.17 vs −0.06</td></tr>
+<tr><td>Proportionality R², soup abundance vs cluster enrichment (9,675 genes)</td><td>0.000</td><td>—</td></tr>
+</table>
+<p style="font-size:9pt; color:#666;"><strong>Table S3.</strong> Ambient decontamination of the MS1-high cluster (n = 216 cells, 80% from one patient). Estimated contamination (α), marker stability and immunometabolic depletion before and after soup subtraction; the proportionality test across 9,675 genes indicates no relationship between soup abundance and cluster enrichment. Values are mean expression unless stated (Section 3.12).</p>
+
+<h3 class="supp">Supplementary Table S4: Module Scores by Monocyte Sub-State</h3>
+<table>
+<tr><th>Cell State</th><th>n</th><th>IIRS<sub>raw</sub></th><th>IIRS<sub>resid</sub></th><th>MS1 Score</th><th>MHC-II Score</th></tr>
+<tr><td>MS1</td><td>15,021</td><td>0.198</td><td>0.108</td><td>0.287</td><td>−0.321</td></tr>
+<tr><td>MS2</td><td>11,439</td><td>0.091</td><td>0.065</td><td>−0.001</td><td>0.429</td></tr>
+<tr><td>MS3</td><td>10,711</td><td>−0.069</td><td>0.013</td><td>−0.289</td><td>0.463</td></tr>
+<tr><td>MS4</td><td>21,386</td><td>−0.153</td><td>−0.117</td><td>−0.057</td><td>−0.236</td></tr>
+</table>
+<p style="font-size:9pt; color:#666;"><strong>Table S4.</strong> Module scores by monocyte sub-state (n = cells per sub-state, total = 58,557). IIRS<sub>resid</sub> represents the variance orthogonal to MS1 and MHC-II; because it is the exact OLS residual of the same cells, every subgroup mean satisfies mean(IIRS<sub>resid</sub>) = mean(IIRS<sub>raw</sub>) − β<sub>0</sub> − β<sub>1</sub>·mean(MHC-II) − β<sub>2</sub>·mean(MS1) identically, so the four rows are internally consistent with a single OLS fit (Section 3.3; grand mean of the residual = 0 up to floating-point error).</p>
+
+<h3 class="supp">Supplementary Table S5: Patient-Level Module Scores in GSE167363</h3>
+<table>
+<tr><th>Patient</th><th>Outcome</th><th>IIRS<sub>R</sub></th><th>MS1</th></tr>
+<tr><td>P25</td><td>survivor</td><td>0.73</td><td>0.80</td></tr>
+<tr><td>NSES</td><td>non-survivor (early)</td><td>0.46</td><td>0.64</td></tr>
+<tr><td>P50</td><td>non-survivor (late)</td><td>0.24</td><td>0.77</td></tr>
+<tr><td>S3</td><td>survivor</td><td>−0.04</td><td>0.63</td></tr>
+<tr><td>S2</td><td>survivor</td><td>−0.10</td><td>0.60</td></tr>
+<tr><td>HC1</td><td>control</td><td>−0.72</td><td>0.46</td></tr>
+<tr><td>HC2</td><td>control</td><td>−0.53</td><td>0.52</td></tr>
+</table>
+<p style="font-size:9pt; color:#666;"><strong>Table S5.</strong> Patient-level module scores in GSE167363 (mean per patient). Non-survivors do not rank above survivors on IIRS<sub>R</sub>; the highest-scoring patient is a survivor. Descriptive only; no inferential statistic is defined at n=2 deaths.</p>
+
+<h3 class="supp">Supplementary Table S6: Fatal-versus-Surviving TF Activity Differences</h3>
+<table>
+<tr><th>TF</th><th>Mean (Fatal)</th><th>Mean (Surviving)</th><th>Δ</th><th>FDR</th></tr>
+<tr><td><strong>ELF5</strong></td><td>1.335</td><td>0.751</td><td>+0.584</td><td>&lt;10<sup>−300</sup></td></tr>
+<tr><td><strong>MYC</strong></td><td>8.407</td><td>7.852</td><td>+0.555</td><td>&lt;10<sup>−300</sup></td></tr>
+<tr><td><strong>MAFG</strong></td><td>0.992</td><td>0.524</td><td>+0.468</td><td>&lt;10<sup>−300</sup></td></tr>
+<tr><td><strong>ZBTB4</strong></td><td>6.729</td><td>6.267</td><td>+0.462</td><td>3.27×10<sup>−14</sup></td></tr>
+<tr><td><strong>PRDM2</strong></td><td>0.894</td><td>0.514</td><td>+0.380</td><td>8.26×10<sup>−15</sup></td></tr>
+<tr><td><strong>TRERF1</strong></td><td>−0.640</td><td>−0.988</td><td>+0.348</td><td>1.08×10<sup>−10</sup></td></tr>
+</table>
+<p style="font-size:9pt; color:#666;"><strong>Table S6.</strong> Exploratory cell-level TF activity differences between fatal (NSES, P50) and surviving (P25, S2, S3) sepsis cases (GSE167363; 2 vs 3 patients). Effect sizes only — cell-level p/FDR values (FDR=0 indicates numerical underflow below 10<sup>−300</sup>) are not evidence of a patient-level difference.</p>
+
+<h3 class="supp">Supplementary Table S7: Pre-Specified Diagnostic and Robustness Tests</h3>
+<table>
+<tr><th>Test</th><th>Pre-Specified Criterion</th><th>Observed Value</th><th>Verdict</th></tr>
+<tr><td><strong>Multicollinearity VIF (Discovery Residual)</strong></td><td>VIF &lt; 2.5</td><td>MHC-II = 1.11, MS1 = 1.11 (Max = 1.11)</td><td style="color:green;"><strong>PASSED</strong></td></tr>
+<tr><td><strong>Multicollinearity VIF (Bulk Residual)</strong></td><td>VIF &lt; 2.5</td><td>MHC-II = 2.02, MS1 = 2.02 (Max = 2.02)</td><td style="color:green;"><strong>PASSED</strong></td></tr>
+<tr><td><strong>Multicollinearity VIF (Bulk Full 28d Logistic)</strong></td><td>VIF &lt; 2.5 for all predictors</td><td>Max VIF = 1.67 (IIRS<sub>resid</sub> = 1.03, MS1 = 1.66, MHC-II = 1.67)</td><td style="color:green;"><strong>PASSED</strong></td></tr>
+<tr><td><strong>GAM Non-Linearity (Discovery SCP548)</strong></td><td>Linear residualization robust vs spline</td><td>ΔR² = +0.1304, r(OLS, GAM) = 0.9116, edf = (5.9, 8.7)</td><td style="color:green;"><strong>PASSED (Robust)</strong></td></tr>
+<tr><td><strong>GAM Non-Linearity (Bulk GSE65682)</strong></td><td>Linear residualization robust vs spline</td><td>ΔR² = +0.0118, r(OLS, GAM) = 0.9843, edf = (2.8, 3.5)</td><td style="color:green;"><strong>PASSED (Robust)</strong></td></tr>
+<tr><td><strong>Integrated Discrimination Improvement (IDI Bulk)</strong></td><td>IDI &gt; 0.02 &amp; p &lt; 0.05</td><td>IDI = +0.00004, bootstrap SE = 0.0033, p = 0.99</td><td style="color:red;"><strong>FAILED (Supports H<sub>2</sub>)</strong></td></tr>
+<tr><td><strong>Permutation Test (1,000 Random Sets)</strong></td><td>Empirical p<sub>perm</sub> &lt; 0.01</td><td>Observed R² = 0.2958 vs Null Mean = 0.0125, p<sub>perm</sub> &lt; 0.001</td><td style="color:green;"><strong>PASSED</strong></td></tr>
+</table>
+<p style="font-size:9pt; color:#666;"><strong>Table S7.</strong> Execution of pre-specified diagnostic and robustness tests across discovery and external cohorts (Protocol Section 4). Specification: GAM = cubic regression splines s(MHC-II) + s(MS1); permutation = GSE167363 2,500-cell subsample, per-gene z-mean scoring, IIRS ~ MHC-II + MS1 against 1,000 random 23-gene sets; IDI on the base/full logistic pair of Section 2.8. All criteria passed except GAM robustness in the single-cell validation under matched scoring (r = 0.7753); IDI confirmed the lack of bulk clinical incremental benefit, reinforcing H<sub>2</sub>.</p>
+
+<h3 class="supp">Supplementary Table S8: Deviations from the Frozen Protocol</h3>
+<table>
+<tr><th>Analysis</th><th>Status relative to protocol v1.0 (12 Oct 2026)</th><th>Note</th></tr>
+<tr><td>Frozen five-panel gene sets; composite IIRS<sub>raw</sub> (union of GLYC/ALARM/NEGREG)</td><td><strong>Pre-specified</strong> (protocol §2)</td><td>Applied without post-hoc gene additions or removals (circularity rule honoured).</td></tr>
+<tr><td>Residual model: IIRS<sub>raw</sub> ~ MHC-II + MS1 + SOFA</td><td><strong>Pre-specified, deviated</strong> (protocol §3)</td><td>SOFA was unavailable in the cohorts; the model was fitted without the SOFA term (Limitation iii).</td></tr>
+<tr><td>Decision rules and thresholds: |partial ρ| &lt; 0.40, ΔAUC &gt; 0.03 (DeLong), Cox/log-rank, H<sub>1</sub> rule ρ(IIRS, CIITA) &lt; −0.60, 28-day mortality endpoint</td><td><strong>Pre-specified, one logged substitution</strong> (protocol §§1, 4)</td><td>Applied with one documented substitution: the executed primary statistic is the <em>marginal</em> in-sample rank correlation ρ(IIRS<sub>resid</sub>, MS1), not the protocol's literal <em>conditional</em> wording ρ(IIRS<sub>resid</sub>, MS1 | MHC-II[, SOFA]); the conditional version was computed as a sensitivity and is reported in Section 2.6 / Section 1.1 footnote (i). Adjudication in Table 4 (Section 4.2).</td></tr>
+<tr><td>IDI &gt; 0.02, permutation test (1,000 random gene sets), VIF &lt; 2.5, GAM non-linearity check</td><td><strong>Pre-specified and executed</strong> (protocol §§3, 4)</td><td>Executed across discovery and external cohorts (Section 3.10, Table S7): VIF passed (max 1.67 &lt; 2.5 in the mortality model; 2.02 in the residual model); GAM confirms linear robustness in discovery and bulk (r = 0.91 and 0.98) but only partly in the single-cell validation under matched scoring (r = 0.78; cubic regression splines s(MHC-II) + s(MS1)); IDI = +0.00004 (p=0.99, confirms H<sub>2</sub>); permutation test passes (p<sub>perm</sub> &lt; 0.001; GSE167363, 2,500-cell subsample, set.seed(42), per-gene z-mean scoring, background = genes detected in &gt;5% of cells excluding the frozen panels, model IIRS ~ MHC-II + MS1).</td></tr>
+<tr><td>Regulon analysis (decoupleR/CollecTRI, ULM; protocol H<sub>4</sub> names candidate drivers HIF1A, CEBPB, RELB)</td><td><strong>Pre-specified, scoped to one cohort</strong> (protocol §§1, H<sub>4</sub>)</td><td>Multiple-testing correction: Benjamini–Hochberg FDR (the protocol did not fix a correction method). Executed only in GSE167363 on a stratified subsample (≤600 cells per outcome stratum, n=1,800; set.seed(42)) because only that cohort carries outcome strata; SCP548 was not scored, and all cell-level correlations are framed as descriptive (pseudoreplication; Sections 2.7, 3.6).</td></tr>
+<tr><td>Kill gates GATE 1–3 (artifact control, MS1 reduction, cross-cohort replication)</td><td><strong>Post-hoc addendum</strong></td><td>Specified in the analysis repository after the protocol freeze; not part of the OSF record. Verdicts in Table S2.</td></tr>
+<tr><td>Deconvolution-adjusted bulk test (EPIC; GATE 4)</td><td><strong>Post-hoc addendum</strong></td><td>Added to probe composition confounding of the bulk null (Section 3.8). Script: <code>pipeline/06_bulk_validation.R</code>; machine-readable output: <code>results/tables/gate4_results.csv</code> (GATE 4 PASS; <code>loss_after_deconv</code> = 0.241, EPIC 1.1.7).</td></tr>
+<tr><td>Trajectory/pseudotime and fixed-map time-course analyses</td><td><strong>Post-hoc, exploratory</strong></td><td>Sections 2.10/3.9; no protocol decision rule attaches to them.</td></tr>
+<tr><td>Within-cohort prognostic test in GSE167363</td><td><strong>Pre-specified but infeasible → descriptive substitution</strong></td><td>Only two deaths; replaced by patient-level descriptive quantities (Section 3.5).</td></tr>
+<tr><td>External bulk cohort (GSE65682)</td><td><strong>Deviation: cohort unnamed in protocol</strong></td><td>Protocol v1.0 specifies "external validation cohorts" generically; the concrete cohort is fixed in the analysis repository as the Dutch MARS consortium cohort (Section 2.4).</td></tr>
+<tr><td>Module scoring algorithm (the protocol fixed the panels, not the scoring rule)</td><td><strong>Protocol silent → documented</strong></td><td>Per-gene z-mean (discovery SCP548, bulk GSE65682); Seurat AddModuleScore (single-cell validation); UCell only for the IIRS<sub>R</sub> axis score (Sections 2.3, 2.5). Quantified post hoc: it drives most of the cross-cohort R² gap (Section 3.4).</td></tr>
+<tr><td>Bulk prognostic model covariates (age, sex)</td><td><strong>Protocol silent → documented</strong></td><td>Included in the bulk logistic, Cox and IDI models (Section 2.8); the protocol fixed endpoints and thresholds but did not specify covariates.</td></tr>
+<tr><td>GSE167363 outcome strata (condition labels)</td><td><strong>Post-hoc correction after external review</strong></td><td>P50 (non-survivor) and P25/S3 (survivors) were re-labelled from an ambiguous “Sepsis_Patient” stratum into the fatal/surviving strata; Tables S5 and S6 and Figures 2, S2, S5 and S6 were regenerated (Sections 2.3, 3.6, 3.7). No threshold or decision rule changed.</td></tr>
+<tr><td>Review-driven post-hoc sensitivities: disjoint 20-gene panel, disjoint 20-gene permutation test, matched-scoring R², protocol-worded partial ρ, GAM-residual ρ, out-of-sample residual transfer, Harmony-space centroid ratios, VIF sample sensitivity, residual-model refit within the n=479 risk set</td><td><strong>Post-hoc addendum</strong></td><td>Sections 3.4, 3.9, 3.10; machine-readable outputs in <code>results/tables/sensitivity_summary.csv</code>, <code>harmony_centroid_ratios.csv</code>, <code>terminal_decile_ratios.csv</code>, <code>refit479_sensitivity.csv</code>.</td></tr>
+<tr><td>Post-hoc IIRS<sub>R</sub> axis score (mean of three z-standardized UCell panel scores)</td><td><strong>Post-hoc construct</strong></td><td>Introduced together with the kill gates after the protocol freeze; feeds GATE 1–2, Table S5 and Sections 3.9; analytically distinct from the frozen 23-gene IIRS<sub>raw</sub>/IIRS<sub>resid</sub> pair (Sections 2.3, 2.9).</td></tr>
+<tr><td>Within-cohort prognostic test in SCP548</td><td><strong>Pre-specified but infeasible → not run</strong></td><td>SCP548 carries no individual-level mortality annotation (Limitation i); the prognostic models of Section 2.8 were executable only in GSE65682 (Sections 2.4, 2.8).</td></tr>
+<tr><td>Fatal-vs-surviving differential TF activity (Section 3.7)</td><td><strong>Post-hoc, exploratory</strong></td><td>Added after the outcome-strata correction (row above); descriptive cell-level comparison of regulon activities between strata, no protocol decision rule attaches (Sections 2.7, 3.7).</td></tr>
+<tr><td>External whole-blood single-cell test of the dilution explanation and SRS endotype contrast (GSE216009; Section 3.11)</td><td><strong>Post-hoc external analysis</strong></td><td>Added after the GATE 4 null to test the transcript-level dilution explanation in an independent cohort (whole-blood atlas<sup>21</sup>; 272,993 annotated leukocytes, SRS endotype labels); the frozen 23-gene panel and the per-gene z-mean scoring rule were applied unchanged; outputs in <code>ms_preview/analysis_gse216009/results/</code>; the SRS comparison is descriptive (nominal p, no multiplicity correction).</td></tr>
+<tr><td>Ambient-RNA decontamination and proportionality test (GATE 5)</td><td><strong>Post-hoc addendum</strong></td><td>Sections 2.11, 3.12; no empty-droplet library available, 19-gene non-monocyte panel, α-clipped soup subtraction. Script <code>reanalysis/03_decontamination.R</code>; outputs in <code>results_v4/</code>. Verdict in Table S2 (PASS), values in Table S3.</td></tr>
+<tr><td>Cluster-occupancy (entropy) analysis on the cluster-structure object</td><td><strong>Post-hoc, exploratory</strong></td><td>Sections 2.11, 3.12; 12,171 monocytes, 20 clusters, 500-permutation null preserving cluster sizes; no protocol decision rule attaches.</td></tr>
+<tr><td>Third GSE167363 object (cluster-structure pipeline, no integration)</td><td><strong>Post-hoc addendum</strong></td><td>Section 2.3(c); used only for Sections 3.9b and 3.12 and Table S3, so no frozen-panel result depends on it.</td></tr>
+<tr><td>Panel-containment sensitivity: 27-gene HIF-1/glycolysis module and disjoint 13-vs-17-gene panels</td><td><strong>Post-hoc addendum</strong></td><td>Section 3.4 (final paragraph), Section 2.11; the composite shares 10/23 genes with this module by construction; full-panel and disjoint-panel correlations reported side by side; outputs in <code>results_v2/</code>.</td></tr>
+<tr><td>Attainable permutation floors and patient-level exact tests</td><td><strong>Post-hoc reporting convention</strong></td><td>Sections 2.8, 3.5; exact permutation p over all 5,040 (n=7) and 120 (n=5) relabellings; smallest attainable two-sided p = 0.20 (2 vs 3) and 0.095 (2 vs 5).</td></tr>
+<tr><td>Regression-to-mean check of the 0–6 h decline</td><td><strong>Post-hoc, exploratory</strong></td><td>Sections 3.9b, 4.6(x); baseline–decline Spearman ρ = −0.70 (p = 0.236, n = 5).</td></tr>
+</table>
+<p style="font-size:9pt; color:#666;"><strong>Table S8.</strong> Deviations from the frozen locked-protocol specification (version 1.0, 12 October 2026), separating pre-specified (locked-protocol) analyses — including the diagnostic tests executed in Section 3.10 — from post-hoc, exploratory additions (Section 2.1).</p>
+
+</body>
+</html>

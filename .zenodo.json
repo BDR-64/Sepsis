@@ -1,0 +1,37 @@
+{
+  "title": "AG-SEPSIS: analysis code, frozen protocol and result tables for the IIRS sepsis monocyte study",
+  "description": "<p>Analysis code, frozen analysis protocol (v1.0, 12 October 2026), result tables and figures for the manuscript <em>An Immunoparalytic Immunometabolic Regulatory State (IIRS) in Human Sepsis Monocytes</em>. The study re-analyses public single-cell (SCP548, GSE167363, GSE216009) and bulk (GSE65682) cohorts. Raw data are not included; accessions are listed in the README. The pre-registration is on the Open Science Framework (https://osf.io/ezkga/; DOI 10.17605/OSF.IO/EZKGA) and is retrospective: the internal pre-analysis freeze predates the OSF record.</p>",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "other-open",
+  "version": "1.0.0",
+  "keywords": [
+    "sepsis",
+    "immunoparalysis",
+    "monocytes",
+    "HLA-DR",
+    "immunometabolism",
+    "single-cell RNA sequencing"
+  ],
+  "creators": [
+    {
+      "name": "Açıkgöz, Abdullah",
+      "affiliation": "Urology, VM Medical Park Hospital, Samsun, Türkiye"
+    },
+    {
+      "name": "Leblebicioğlu, Hakan",
+      "affiliation": "Infectious Disease, VM Medical Park Hospital, Samsun, Türkiye"
+    },
+    {
+      "name": "Bedir, Abdulkerim",
+      "affiliation": "Central Laboratory, VM Medical Park Hospital, Samsun, Türkiye"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/OSF.IO/EZKGA",
+      "relation": "isRelatedTo",
+      "scheme": "doi"
+    }
+  ]
+}

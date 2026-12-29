@@ -1,0 +1,12 @@
+"metric","value"
+"MS1_vif_residual_model",2.02367024652926
+"MHCII_vif_residual_model",2.02367024652926
+"age_vif_full_model",1.01828437998736
+"male_vif_full_model",1.0022597969669
+"MS1_vif_full_model",1.66059862763517
+"MHCII_vif_full_model",1.66786448577911
+"IIRS_resid_vif_full_model",1.02832758483607
+"gam_r_ols_vs_spline",0.984341175159186
+"gam_delta_r2",0.0117537974422162
+"gam_r2",0.664946910220406
+"gam_resid_spearman_ms1",-0.00807542433276467

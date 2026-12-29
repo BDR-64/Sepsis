@@ -1,0 +1,100 @@
+# IIRS 2.0 — gen setleri ve analiz parametreleri
+# Tek doğruluk kaynağı. Seed sabit: tekrar üretkenlik için.
+
+seed: 42
+
+modules:
+  immuno_paralysis_pos:   # yüksek olması beklenen
+    - S100A8
+    - S100A9
+    - RETN
+    - FCN1
+    - CD163
+    - PLAUR
+    - IL1RN
+    - LGALS3
+
+  immuno_paralysis_neg:   # düşük olması beklenen (HLA-II / CIITA ekseni)
+    - HLA-DRA
+    - HLA-DRB1
+    - HLA-DPA1
+    - HLA-DPB1
+    - CD74
+    - CIITA
+
+  glycolysis:
+    - HK2
+    - PFKP
+    - ENO1
+    - PGK1
+    - PKM
+    - LDHA
+    - SLC2A3
+
+  oxphos:
+    - NDUFA1
+    - NDUFA4
+    - NDUFB8
+    - COX5A
+    - COX6C
+    - ATP5F1A
+    - ATP5MC1
+
+  tf_high:
+    - HIF1A
+    - STAT3
+    - CEBPB
+    - IRF7
+    - NFKB1
+
+  tf_low:
+    - CIITA
+
+# Referans imzalar — head-to-head karşılaştırma için
+reference_signatures:
+  ms1:                      # Reyes et al. 2020 (kısmi, yayın-imzalı çekirdek)
+    - RETN
+    - ALOX5AP
+    - IL1R2
+    - S100A8
+    - S100A9
+    - S100A12
+    - FCN1
+  hla_dr_low:               # Yao et al. 2023 çekirdeği
+    - S100A8
+    - S100A9
+    - S100A12
+    - RETN
+    - VCAN
+    - IL1R2
+
+# Artifakt kontrol genleri (GATE 1 için)
+artifact_checks:
+  interferon: [IFI44, IFI44L, ISG15, MX1, OAS1]   # genel IFN-yanıtı eksenine bak
+  cell_cycle: [MKI67, TUBB, STMN1]
+  stress:     [FOS, JUN, HSPA1A, DNAJB1]           # dissociation stresi
+
+qc:
+  min_features: 300
+  max_features_monocytes: 6000
+  max_mito_pct: 15
+  max_ribo_pct_monocytes: 40   # monositlerde yüksek ribo beklenir, sıkı eşik değil
+  doublet_method: scDblFinder
+
+scoring:
+  primary_method: UCell        # AddModuleScore ve AUCell sadece duyarlılık
+  z_transform: within_dataset
+  intersection_rule:
+    threshold: median          # veya "q75"
+    min_axes: 3                # en az 3 eksende üstünde olan hücre = IIRS-R^hi
+
+gates:
+  gate1_max_corr_nCount: 0.8
+  gate2_ms1_variance_explained: 0.8
+
+bulk:
+  deconvolution_method: EPIC   # alternatif: CIBERSORTx (web), MuSiC
+  covariates: [monocyte_frac, neutrophil_frac, day, site]
+  models:
+    mortality: logistic_nested_cv
+    trajectory: mixed_effect_patient_random

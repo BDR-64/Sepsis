@@ -1,0 +1,17 @@
+AG-SEPSIS v1.0.0 — license statement
+====================================
+
+This repository uses two licenses:
+
+1. Code — MIT License (see LICENSES/MIT.txt)
+   Applies to the analysis code: everything under scripts/ and the R
+   scripts under gse216009/ (files ending in .R, .py, .sh, .yml).
+
+2. Tables, figures, protocol and manuscript — Creative Commons
+   Attribution 4.0 International (CC-BY-4.0; see LICENSES/CC-BY-4.0.txt)
+   Applies to tables/, figures/, protocols/, the manuscript files
+   (AG-SEPSIS_Manuscript.pdf, .docx, .html), FIGURES.md, README.md and
+   CITATION.cff.
+
+When you reuse a file, follow the license that applies to it. Cite the
+manuscript and the archived release (see CITATION.cff and README.md).

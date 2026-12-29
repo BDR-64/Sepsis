@@ -1,0 +1,17 @@
+# pySCENIC pipeline ortamı (05_regulons için)
+# conda env create -f pipeline/config/conda_env.yml
+name: iirs-pyscenic
+channels:
+  - bioconda
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pyscenic=0.12.1
+  - scanpy>=1.9
+  - anndata>=0.8
+  - loompy>=3.0
+  - pandas
+  - numpy
+  - pip
+  - pip:
+      - arboreto  # grnboost2 (stability scripti için)

@@ -1,0 +1,2 @@
+"gate4","auc_iirs","auc_hladra","loss_after_deconv","epic_used","cox_hr_iirs","cox_p_iirs","beta_iirs_unadj","p_iirs_unadj","beta_iirs_adj","p_iirs_adj","beta_monocyte"
+"PASS",0.545637105674986,0.577082246791924,0.240953700818804,TRUE,8.28817971076668,0.52070486486877,3.66601987752717,0.317836665247604,2.7826788207617,0.46003372240277,-2.0362023276

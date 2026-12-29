@@ -1,0 +1,8 @@
+"Test","Pre_Registered_Criterion","Observed_Value","Verdict"
+"Multicollinearity VIF (Discovery Residual)","VIF < 2.5","MHCII=1.11, MS1=1.11 (Max=1.11)","PASSED"
+"Multicollinearity VIF (Bulk Residual)","VIF < 2.5","MHCII=2.02, MS1=2.02 (Max=2.02)","PASSED"
+"Multicollinearity VIF (Bulk Full 28d Logistic)","VIF < 2.5 for all predictors","Max VIF=1.67 (IIRS_resid=1.03, MS1=1.66, MHCII=1.67)","PASSED"
+"GAM Non-Linearity Check (Discovery SCP548)","Linear residualization robust vs spline","Delta R2=+0.1304, r(OLS,GAM)=0.9116, edf=(5.9, 8.7)","PASSED (Linear Residual Robust)"
+"GAM Non-Linearity Check (Bulk GSE65682)","Linear residualization robust vs spline","Delta R2=+0.0118, r(OLS,GAM)=0.9843, edf=(2.8, 3.5)","PASSED (Linear Residual Robust)"
+"Integrated Discrimination Improvement (IDI Bulk)","IDI > 0.02 & p < 0.05","IDI = +0.00004, SE = 0.0033, p = 0.99 (paired bootstrap; replaces the earlier in-sample IDI +0.000118, SE 0.000347, p 0.7339)","FAILED (Supports H2)"
+"Permutation Test (1,000 Random 23-gene Sets)","Empirical p_perm < 0.01","Observed R2=0.2958 vs Null Mean=0.0125 (Null Ortho=0.9875), p_perm < 0.001","PASSED (p_perm < 0.001)"
