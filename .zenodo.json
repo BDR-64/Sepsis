@@ -26,12 +26,5 @@
       "name": "Bedir, Abdulkerim",
       "affiliation": "Central Laboratory, VM Medical Park Hospital, Samsun, Türkiye"
     }
-  ],
-  "related_identifiers": [
-    {
-      "identifier": "10.17605/OSF.IO/EZKGA",
-      "relation": "isRelatedTo",
-      "scheme": "doi"
-    }
   ]
 }
