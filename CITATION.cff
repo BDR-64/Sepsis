@@ -27,5 +27,8 @@ keywords:
   - single-cell RNA sequencing
 identifiers:
   - type: doi
+    value: 10.5281/zenodo.25841302
+    description: "Archived release v1.0.0 (Zenodo)"
+  - type: doi
     value: 10.17605/OSF.IO/EZKGA
     description: "OSF pre-registration (retrospective; protocol v1.0 frozen 12 October 2026)"

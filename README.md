@@ -8,7 +8,7 @@ Hakan Leblebicioğlu, Abdulkerim Bedir).
   `10.17605/OSF.IO/EZKGA` (registered 29 December 2026; the internal
   pre-analysis freeze of protocol v1.0 is dated 12 October 2026).
 * **Code repository (GitHub):** <https://github.com/BDR-64/Sepsis>
-* **Archived release (Zenodo):** `[Zenodo DOI — to be inserted after the first release]`
+* **Archived release (Zenodo, v1.0.0):** DOI `10.5281/zenodo.25841302` — <https://doi.org/10.5281/zenodo.25841302> (concept DOI for all versions: `10.5281/zenodo.25841301`).
 * **Manuscript:** `AG-SEPSIS_Manuscript.pdf` / `.docx` / `.html` in this folder.
 
 ## What is in this repository
@@ -92,5 +92,4 @@ The GSE216009 analysis (`gse216009/`) runs separately; see
 ## Citation
 
 Cite the manuscript and this archived release. Citation metadata is in
-`CITATION.cff`. The Zenodo DOI is shown at the top of this file once the release
-is archived.
+`CITATION.cff`.
